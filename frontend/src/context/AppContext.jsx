@@ -37,10 +37,17 @@ export const AppProvider = ({ children }) => {
     localStorage.setItem('theme', theme);
   }, [theme]);
 
-  // Initial load: Fetch user and datasets
+  // Fetch datasets whenever auth token changes
   useEffect(() => {
-    loadDatasets();
-  }, []);
+    if (token) {
+      loadDatasets();
+    } else {
+      setDatasets([]);
+      setSelectedDatasetId('');
+      setCurrentDataset(null);
+      setDashboardData(null);
+    }
+  }, [token]);
 
   // Fetch dashboard data when selected dataset changes
   useEffect(() => {
