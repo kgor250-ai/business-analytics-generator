@@ -1,0 +1,1404 @@
+date,product,category,region,sales,revenue,expenses,profit,customer_count
+2025-01-01,Pro Laptop 15,Electronics,East,4,4800,3415.04,1384.96,4
+2025-01-01,Standing Desk Converter,Home Goods,North,10,2900,1523.99,1376.01,7
+2025-01-02,Organic Cotton Hoodie,Apparel,Central,10,850,306.19,543.81,7
+2025-01-02,Standing Desk Converter,Home Goods,West,4,1160,625.21,534.79,3
+2025-01-02,Pro Laptop 15,Electronics,South,12,14400,10224.02,4175.98,10
+2025-01-03,Stainless Steel Water Bottle,Home Goods,North,2,70,46.1,23.9,1
+2025-01-03,Stainless Steel Water Bottle,Home Goods,Central,5,175,101.32,73.68,5
+2025-01-03,Standing Desk Converter,Home Goods,North,15,4350,2272.03,2077.97,14
+2025-01-04,Stainless Steel Water Bottle,Home Goods,Central,4,140,84.71,55.29,2
+2025-01-04,Organic Cotton Hoodie,Apparel,East,2,170,103.49,66.51,2
+2025-01-04,Running Shoes Ultra,Apparel,East,8,1120,513.61,606.39,7
+2025-01-04,Stainless Steel Water Bottle,Home Goods,East,4,140,83.16,56.84,4
+2025-01-04,Smart Earbuds Pro,Electronics,Central,11,1650,727.7,922.3,11
+2025-01-04,Ergonomic Office Chair,Home Goods,West,7,2450,1277.15,1172.85,8
+2025-01-05,Organic Cotton Hoodie,Apparel,East,14,1190,459.57,730.43,10
+2025-01-05,Pro Laptop 15,Electronics,East,7,8400,5967.05,2432.95,5
+2025-01-05,Classic Denim Jacket,Apparel,East,4,380,194.49,185.51,3
+2025-01-05,Noise Canceling Headphones,Electronics,South,5,1400,711.28,688.72,5
+2025-01-05,Standing Desk Converter,Home Goods,East,12,3480,1831.31,1648.69,13
+2025-01-05,Running Shoes Ultra,Apparel,East,4,560,289.88,270.12,3
+2025-01-06,Smart Earbuds Pro,Electronics,North,14,2100,919.93,1180.07,14
+2025-01-06,Running Shoes Ultra,Apparel,Central,2,280,142.31,137.69,1
+2025-01-06,Noise Canceling Headphones,Electronics,Central,5,1400,748.7,651.3,5
+2025-01-06,Pro Laptop 15,Electronics,North,11,13200,9394.82,3805.18,11
+2025-01-06,Stainless Steel Water Bottle,Home Goods,North,5,175,84.56,90.44,4
+2025-01-07,Standing Desk Converter,Home Goods,South,9,2610,1396.07,1213.93,10
+2025-01-07,Mechanical Gaming Keyboard,Electronics,Central,10,1200,563.95,636.05,8
+2025-01-07,Ergonomic Office Chair,Home Goods,Central,13,4550,2386.51,2163.49,15
+2025-01-07,Classic Denim Jacket,Apparel,East,8,760,325.88,434.12,9
+2025-01-08,Organic Cotton Hoodie,Apparel,North,4,340,164.51,175.49,4
+2025-01-08,Smart Earbuds Pro,Electronics,West,14,2100,918.11,1181.89,15
+2025-01-08,Ergonomic Office Chair,Home Goods,South,11,3850,2006.39,1843.61,10
+2025-01-08,Mechanical Gaming Keyboard,Electronics,Central,14,1680,802.3,877.7,16
+2025-01-09,Organic Cotton Hoodie,Apparel,East,7,595,259.78,335.22,7
+2025-01-09,Noise Canceling Headphones,Electronics,Central,8,2240,1130.45,1109.55,6
+2025-01-09,Stainless Steel Water Bottle,Home Goods,North,10,350,149.93,200.07,9
+2025-01-09,Pro Laptop 15,Electronics,North,12,14400,10233.4,4166.6,9
+2025-01-09,Pro Laptop 15,Electronics,East,2,2400,1728.14,671.86,1
+2025-01-09,Noise Canceling Headphones,Electronics,South,9,2520,1270.95,1249.05,10
+2025-01-10,Classic Denim Jacket,Apparel,West,4,380,200.31,179.69,4
+2025-01-10,Organic Cotton Hoodie,Apparel,North,2,170,94.65,75.35,1
+2025-01-10,Running Shoes Ultra,Apparel,West,14,1960,877.81,1082.19,14
+2025-01-10,Smart Earbuds Pro,Electronics,North,7,1050,492.77,557.23,7
+2025-01-10,Smart Earbuds Pro,Electronics,South,4,600,273.56,326.44,3
+2025-01-10,Running Shoes Ultra,Apparel,South,5,700,325.82,374.18,5
+2025-01-11,Noise Canceling Headphones,Electronics,Central,2,560,287.28,272.72,2
+2025-01-11,Pro Laptop 15,Electronics,North,15,18000,12788.91,5211.09,12
+2025-01-12,Noise Canceling Headphones,Electronics,West,4,1120,603.91,516.09,4
+2025-01-12,Ergonomic Office Chair,Home Goods,West,1,350,229.34,120.66,1
+2025-01-12,Noise Canceling Headphones,Electronics,East,7,1960,1016.35,943.65,7
+2025-01-12,Standing Desk Converter,Home Goods,West,3,870,463.55,406.45,2
+2025-01-12,Pro Laptop 15,Electronics,Central,12,14400,10229.4,4170.6,12
+2025-01-13,Pro Laptop 15,Electronics,Central,8,9600,6827.63,2772.37,9
+2025-01-13,Ergonomic Office Chair,Home Goods,North,9,3150,1628.61,1521.39,7
+2025-01-14,Smart Earbuds Pro,Electronics,South,7,1050,465.39,584.61,8
+2025-01-14,Organic Cotton Hoodie,Apparel,Central,10,850,306.79,543.21,7
+2025-01-14,Classic Denim Jacket,Apparel,Central,9,855,379.24,475.76,7
+2025-01-14,Stainless Steel Water Bottle,Home Goods,South,5,175,82.81,92.19,5
+2025-01-14,Mechanical Gaming Keyboard,Electronics,West,6,720,376.81,343.19,7
+2025-01-14,Pro Laptop 15,Electronics,West,10,12000,8549.93,3450.07,11
+2025-01-15,Standing Desk Converter,Home Goods,South,9,2610,1366.93,1243.07,10
+2025-01-15,Smart Earbuds Pro,Electronics,South,6,900,407.82,492.18,5
+2025-01-16,Mechanical Gaming Keyboard,Electronics,Central,13,1560,749.43,810.57,9
+2025-01-16,Standing Desk Converter,Home Goods,East,15,4350,2284.85,2065.15,17
+2025-01-16,Ergonomic Office Chair,Home Goods,East,2,700,405.04,294.96,2
+2025-01-16,Ergonomic Office Chair,Home Goods,East,5,1750,932.22,817.78,5
+2025-01-16,Organic Cotton Hoodie,Apparel,East,9,765,296.98,468.02,10
+2025-01-16,Pro Laptop 15,Electronics,North,11,13200,9374.06,3825.94,9
+2025-01-17,Stainless Steel Water Bottle,Home Goods,South,11,385,181.09,203.91,8
+2025-01-17,Noise Canceling Headphones,Electronics,Central,12,3360,1704.25,1655.75,8
+2025-01-18,Ergonomic Office Chair,Home Goods,Central,1,350,222.56,127.44,1
+2025-01-18,Ergonomic Office Chair,Home Goods,West,3,1050,546.88,503.12,2
+2025-01-19,Stainless Steel Water Bottle,Home Goods,South,11,385,148.23,236.77,8
+2025-01-19,Standing Desk Converter,Home Goods,West,10,2900,1538.73,1361.27,11
+2025-01-20,Ergonomic Office Chair,Home Goods,South,15,5250,2723.55,2526.45,11
+2025-01-20,Stainless Steel Water Bottle,Home Goods,West,13,455,191.15,263.85,13
+2025-01-20,Organic Cotton Hoodie,Apparel,East,3,255,130.43,124.57,2
+2025-01-21,Noise Canceling Headphones,Electronics,South,4,1120,601.75,518.25,3
+2025-01-21,Mechanical Gaming Keyboard,Electronics,South,4,480,226.06,253.94,3
+2025-01-22,Mechanical Gaming Keyboard,Electronics,North,13,1560,732.56,827.44,13
+2025-01-22,Running Shoes Ultra,Apparel,Central,6,840,407.27,432.73,4
+2025-01-22,Mechanical Gaming Keyboard,Electronics,South,10,1200,598.31,601.69,8
+2025-01-22,Smart Earbuds Pro,Electronics,Central,7,1050,475.56,574.44,7
+2025-01-23,Classic Denim Jacket,Apparel,Central,2,190,102.33,87.67,1
+2025-01-23,Mechanical Gaming Keyboard,Electronics,North,12,1440,684.62,755.38,11
+2025-01-23,Standing Desk Converter,Home Goods,South,6,1740,924.41,815.59,7
+2025-01-23,Stainless Steel Water Bottle,Home Goods,Central,6,210,106.85,103.15,4
+2025-01-23,Mechanical Gaming Keyboard,Electronics,Central,5,600,310.01,289.99,4
+2025-01-24,Standing Desk Converter,Home Goods,South,4,1160,623.92,536.08,4
+2025-01-24,Ergonomic Office Chair,Home Goods,Central,10,3500,1818.54,1681.46,9
+2025-01-24,Pro Laptop 15,Electronics,East,5,6000,4264.46,1735.54,5
+2025-01-24,Classic Denim Jacket,Apparel,East,8,760,344.88,415.12,8
+2025-01-25,Noise Canceling Headphones,Electronics,South,11,3080,1548.82,1531.18,10
+2025-01-25,Classic Denim Jacket,Apparel,East,2,190,121.83,68.17,2
+2025-01-25,Mechanical Gaming Keyboard,Electronics,South,13,1560,728.96,831.04,9
+2025-01-25,Organic Cotton Hoodie,Apparel,West,10,850,343.24,506.76,7
+2025-01-25,Running Shoes Ultra,Apparel,Central,4,560,277.33,282.67,3
+2025-01-25,Running Shoes Ultra,Apparel,South,3,420,214.52,205.48,2
+2025-01-26,Running Shoes Ultra,Apparel,South,3,420,221.18,198.82,3
+2025-01-26,Noise Canceling Headphones,Electronics,North,9,2520,1276.21,1243.79,10
+2025-01-27,Ergonomic Office Chair,Home Goods,West,11,3850,2008.9,1841.1,10
+2025-01-27,Stainless Steel Water Bottle,Home Goods,West,10,350,161.68,188.32,11
+2025-01-27,Running Shoes Ultra,Apparel,Central,8,1120,525.37,594.63,8
+2025-01-27,Noise Canceling Headphones,Electronics,West,5,1400,738.83,661.17,5
+2025-01-27,Mechanical Gaming Keyboard,Electronics,Central,8,960,473.2,486.8,6
+2025-01-28,Mechanical Gaming Keyboard,Electronics,South,5,600,295.11,304.89,5
+2025-01-28,Smart Earbuds Pro,Electronics,South,3,450,210.41,239.59,3
+2025-01-29,Smart Earbuds Pro,Electronics,West,7,1050,474.89,575.11,6
+2025-01-29,Pro Laptop 15,Electronics,South,14,16800,11923.91,4876.09,16
+2025-01-29,Classic Denim Jacket,Apparel,North,14,1330,604.63,725.37,13
+2025-01-30,Pro Laptop 15,Electronics,East,5,6000,4288.91,1711.09,5
+2025-01-30,Running Shoes Ultra,Apparel,Central,12,1680,758.06,921.94,13
+2025-01-30,Organic Cotton Hoodie,Apparel,West,4,340,137.28,202.72,3
+2025-01-30,Running Shoes Ultra,Apparel,East,11,1540,695.56,844.44,9
+2025-01-30,Ergonomic Office Chair,Home Goods,West,15,5250,2710.74,2539.26,15
+2025-01-31,Running Shoes Ultra,Apparel,Central,10,1400,634.83,765.17,7
+2025-01-31,Running Shoes Ultra,Apparel,South,14,1960,865.78,1094.22,10
+2025-02-01,Stainless Steel Water Bottle,Home Goods,South,8,280,115.71,164.29,8
+2025-02-01,Running Shoes Ultra,Apparel,East,13,1820,827.8,992.2,11
+2025-02-01,Smart Earbuds Pro,Electronics,West,1,150,103.71,46.29,1
+2025-02-01,Stainless Steel Water Bottle,Home Goods,South,11,385,140.09,244.91,12
+2025-02-01,Pro Laptop 15,Electronics,North,4,4800,3413.97,1386.03,2
+2025-02-02,Organic Cotton Hoodie,Apparel,South,8,680,275.13,404.87,7
+2025-02-02,Organic Cotton Hoodie,Apparel,West,12,1020,376.53,643.47,10
+2025-02-02,Classic Denim Jacket,Apparel,Central,12,1140,517.33,622.67,13
+2025-02-03,Mechanical Gaming Keyboard,Electronics,North,10,1200,556.16,643.84,8
+2025-02-03,Running Shoes Ultra,Apparel,West,12,1680,733.92,946.08,11
+2025-02-03,Organic Cotton Hoodie,Apparel,North,12,1020,399.76,620.24,13
+2025-02-04,Smart Earbuds Pro,Electronics,Central,13,1950,851.85,1098.15,12
+2025-02-04,Stainless Steel Water Bottle,Home Goods,North,9,315,142.14,172.86,6
+2025-02-04,Running Shoes Ultra,Apparel,West,2,280,144.51,135.49,1
+2025-02-04,Noise Canceling Headphones,Electronics,South,7,1960,992.93,967.07,6
+2025-02-04,Mechanical Gaming Keyboard,Electronics,Central,13,1560,761.38,798.62,14
+2025-02-04,Noise Canceling Headphones,Electronics,West,14,3920,1997.9,1922.1,11
+2025-02-05,Smart Earbuds Pro,Electronics,East,15,2250,1000.29,1249.71,16
+2025-02-05,Classic Denim Jacket,Apparel,Central,11,1045,462.05,582.95,7
+2025-02-05,Stainless Steel Water Bottle,Home Goods,South,8,280,110.55,169.45,8
+2025-02-06,Mechanical Gaming Keyboard,Electronics,Central,12,1440,704.6,735.4,11
+2025-02-06,Standing Desk Converter,Home Goods,South,2,580,315.86,264.14,1
+2025-02-06,Standing Desk Converter,Home Goods,South,12,3480,1826.42,1653.58,12
+2025-02-06,Noise Canceling Headphones,Electronics,North,2,560,298.24,261.76,1
+2025-02-07,Mechanical Gaming Keyboard,Electronics,Central,6,720,356.3,363.7,5
+2025-02-07,Running Shoes Ultra,Apparel,Central,6,840,380.83,459.17,5
+2025-02-07,Mechanical Gaming Keyboard,Electronics,East,4,480,230.43,249.57,3
+2025-02-08,Standing Desk Converter,Home Goods,South,4,1160,614.74,545.26,3
+2025-02-08,Classic Denim Jacket,Apparel,Central,10,950,417.73,532.27,7
+2025-02-09,Mechanical Gaming Keyboard,Electronics,South,6,720,343.07,376.93,4
+2025-02-09,Standing Desk Converter,Home Goods,South,5,1450,757.05,692.95,3
+2025-02-09,Mechanical Gaming Keyboard,Electronics,South,11,1320,649.08,670.92,10
+2025-02-10,Classic Denim Jacket,Apparel,East,8,760,346.54,413.46,6
+2025-02-10,Pro Laptop 15,Electronics,East,14,16800,11926.5,4873.5,15
+2025-02-11,Noise Canceling Headphones,Electronics,North,10,2800,1433.33,1366.67,7
+2025-02-11,Ergonomic Office Chair,Home Goods,Central,5,1750,908.83,841.17,4
+2025-02-11,Standing Desk Converter,Home Goods,West,10,2900,1531.83,1368.17,10
+2025-02-11,Standing Desk Converter,Home Goods,West,8,2320,1245.88,1074.12,6
+2025-02-11,Classic Denim Jacket,Apparel,West,5,475,230.59,244.41,3
+2025-02-12,Organic Cotton Hoodie,Apparel,South,5,425,184.72,240.28,3
+2025-02-12,Ergonomic Office Chair,Home Goods,Central,2,700,372.04,327.96,1
+2025-02-13,Noise Canceling Headphones,Electronics,East,1,280,155.42,124.58,1
+2025-02-13,Noise Canceling Headphones,Electronics,North,11,3080,1555.5,1524.5,9
+2025-02-13,Classic Denim Jacket,Apparel,South,7,665,290.16,374.84,5
+2025-02-13,Ergonomic Office Chair,Home Goods,East,14,4900,2531.4,2368.6,10
+2025-02-13,Mechanical Gaming Keyboard,Electronics,Central,12,1440,702.09,737.91,13
+2025-02-13,Noise Canceling Headphones,Electronics,North,8,2240,1155.99,1084.01,8
+2025-02-14,Standing Desk Converter,Home Goods,Central,8,2320,1224.7,1095.3,7
+2025-02-14,Running Shoes Ultra,Apparel,East,10,1400,616.27,783.73,7
+2025-02-14,Classic Denim Jacket,Apparel,Central,1,95,89.98,5.02,1
+2025-02-14,Mechanical Gaming Keyboard,Electronics,Central,1,120,94.34,25.66,1
+2025-02-15,Noise Canceling Headphones,Electronics,East,3,840,469.86,370.14,2
+2025-02-15,Noise Canceling Headphones,Electronics,North,8,2240,1140.66,1099.34,6
+2025-02-15,Smart Earbuds Pro,Electronics,South,6,900,413.52,486.48,5
+2025-02-15,Running Shoes Ultra,Apparel,Central,1,140,85.47,54.53,1
+2025-02-15,Stainless Steel Water Bottle,Home Goods,North,13,455,179.19,275.81,12
+2025-02-15,Pro Laptop 15,Electronics,Central,8,9600,6823.6,2776.4,6
+2025-02-16,Classic Denim Jacket,Apparel,West,11,1045,464.89,580.11,7
+2025-02-16,Mechanical Gaming Keyboard,Electronics,Central,3,360,211.75,148.25,2
+2025-02-16,Noise Canceling Headphones,Electronics,North,1,280,188.79,91.21,1
+2025-02-16,Organic Cotton Hoodie,Apparel,South,5,425,179.79,245.21,4
+2025-02-17,Organic Cotton Hoodie,Apparel,North,8,680,287.62,392.38,8
+2025-02-17,Ergonomic Office Chair,Home Goods,West,15,5250,2737.25,2512.75,14
+2025-02-18,Running Shoes Ultra,Apparel,West,8,1120,495.97,624.03,7
+2025-02-18,Running Shoes Ultra,Apparel,South,15,2100,931.97,1168.03,16
+2025-02-18,Ergonomic Office Chair,Home Goods,North,5,1750,939.77,810.23,5
+2025-02-18,Stainless Steel Water Bottle,Home Goods,Central,5,175,101.92,73.08,4
+2025-02-19,Classic Denim Jacket,Apparel,Central,11,1045,467.03,577.97,8
+2025-02-19,Standing Desk Converter,Home Goods,West,6,1740,919.96,820.04,6
+2025-02-19,Running Shoes Ultra,Apparel,West,15,2100,919.48,1180.52,11
+2025-02-19,Organic Cotton Hoodie,Apparel,Central,7,595,225.51,369.49,7
+2025-02-20,Stainless Steel Water Bottle,Home Goods,West,12,420,190.1,229.9,10
+2025-02-20,Ergonomic Office Chair,Home Goods,West,1,350,190.68,159.32,1
+2025-02-21,Smart Earbuds Pro,Electronics,West,2,300,158.67,141.33,1
+2025-02-21,Ergonomic Office Chair,Home Goods,West,14,4900,2554.47,2345.53,10
+2025-02-21,Noise Canceling Headphones,Electronics,East,6,1680,873.05,806.95,5
+2025-02-21,Smart Earbuds Pro,Electronics,East,14,2100,945.35,1154.65,13
+2025-02-22,Noise Canceling Headphones,Electronics,Central,1,280,172.79,107.21,1
+2025-02-22,Mechanical Gaming Keyboard,Electronics,South,12,1440,669.07,770.93,14
+2025-02-22,Smart Earbuds Pro,Electronics,West,3,450,231.23,218.77,3
+2025-02-22,Pro Laptop 15,Electronics,East,13,15600,11057.53,4542.47,11
+2025-02-23,Ergonomic Office Chair,Home Goods,South,9,3150,1643.54,1506.46,9
+2025-02-23,Ergonomic Office Chair,Home Goods,South,3,1050,548.55,501.45,3
+2025-02-23,Classic Denim Jacket,Apparel,South,8,760,366.08,393.92,6
+2025-02-23,Noise Canceling Headphones,Electronics,East,8,2240,1136.49,1103.51,5
+2025-02-23,Noise Canceling Headphones,Electronics,East,11,3080,1569.6,1510.4,8
+2025-02-24,Classic Denim Jacket,Apparel,East,11,1045,488.29,556.71,11
+2025-02-24,Noise Canceling Headphones,Electronics,East,4,1120,609.97,510.03,4
+2025-02-24,Smart Earbuds Pro,Electronics,South,7,1050,485.74,564.26,6
+2025-02-24,Mechanical Gaming Keyboard,Electronics,North,14,1680,804.62,875.38,11
+2025-02-25,Pro Laptop 15,Electronics,Central,12,14400,10227.35,4172.65,13
+2025-02-25,Mechanical Gaming Keyboard,Electronics,South,10,1200,591.09,608.91,8
+2025-02-25,Organic Cotton Hoodie,Apparel,Central,5,425,185.5,239.5,5
+2025-02-25,Ergonomic Office Chair,Home Goods,North,15,5250,2733.24,2516.76,10
+2025-02-25,Noise Canceling Headphones,Electronics,North,10,2800,1421.42,1378.58,7
+2025-02-25,Mechanical Gaming Keyboard,Electronics,East,12,1440,683.7,756.3,9
+2025-02-26,Stainless Steel Water Bottle,Home Goods,Central,9,315,154.11,160.89,10
+2025-02-26,Mechanical Gaming Keyboard,Electronics,West,13,1560,733.28,826.72,14
+2025-02-26,Smart Earbuds Pro,Electronics,West,2,300,141.33,158.67,2
+2025-02-26,Running Shoes Ultra,Apparel,Central,6,840,369.06,470.94,5
+2025-02-26,Mechanical Gaming Keyboard,Electronics,Central,2,240,135.47,104.53,2
+2025-02-26,Mechanical Gaming Keyboard,Electronics,Central,7,840,427.01,412.99,8
+2025-02-27,Organic Cotton Hoodie,Apparel,West,1,85,62.88,22.12,1
+2025-02-27,Stainless Steel Water Bottle,Home Goods,Central,4,140,82.14,57.86,4
+2025-02-28,Mechanical Gaming Keyboard,Electronics,West,2,240,121.29,118.71,2
+2025-02-28,Mechanical Gaming Keyboard,Electronics,West,2,240,119.37,120.63,2
+2025-02-28,Ergonomic Office Chair,Home Goods,West,8,2800,1461.7,1338.3,9
+2025-02-28,Standing Desk Converter,Home Goods,West,10,2900,1538.4,1361.6,7
+2025-02-28,Running Shoes Ultra,Apparel,North,14,1960,867.02,1092.98,12
+2025-03-01,Pro Laptop 15,Electronics,East,4,4800,3424.95,1375.05,4
+2025-03-01,Stainless Steel Water Bottle,Home Goods,North,11,385,153.53,231.47,12
+2025-03-01,Stainless Steel Water Bottle,Home Goods,North,7,245,101.41,143.59,8
+2025-03-01,Noise Canceling Headphones,Electronics,North,11,3080,1554.54,1525.46,11
+2025-03-02,Pro Laptop 15,Electronics,East,4,4800,3449.5,1350.5,4
+2025-03-02,Organic Cotton Hoodie,Apparel,North,14,1190,459.43,730.57,11
+2025-03-03,Organic Cotton Hoodie,Apparel,East,13,1105,401.64,703.36,14
+2025-03-03,Pro Laptop 15,Electronics,East,14,16800,11949.28,4850.72,16
+2025-03-03,Standing Desk Converter,Home Goods,East,13,3770,1962.85,1807.15,13
+2025-03-04,Ergonomic Office Chair,Home Goods,North,6,2100,1120.55,979.45,4
+2025-03-04,Stainless Steel Water Bottle,Home Goods,North,3,105,52.94,52.06,2
+2025-03-05,Standing Desk Converter,Home Goods,North,12,3480,1807.86,1672.14,11
+2025-03-05,Stainless Steel Water Bottle,Home Goods,Central,10,350,129.91,220.09,9
+2025-03-05,Classic Denim Jacket,Apparel,North,12,1140,520.25,619.75,13
+2025-03-05,Standing Desk Converter,Home Goods,East,8,2320,1233.95,1086.05,5
+2025-03-05,Noise Canceling Headphones,Electronics,West,7,1960,1015.87,944.13,6
+2025-03-06,Smart Earbuds Pro,Electronics,North,6,900,422.37,477.63,4
+2025-03-06,Mechanical Gaming Keyboard,Electronics,Central,11,1320,636.34,683.66,11
+2025-03-06,Running Shoes Ultra,Apparel,Central,9,1260,558.27,701.73,8
+2025-03-06,Running Shoes Ultra,Apparel,North,13,1820,816.58,1003.42,14
+2025-03-06,Standing Desk Converter,Home Goods,South,7,2030,1075.32,954.68,5
+2025-03-07,Noise Canceling Headphones,Electronics,West,7,1960,1017.83,942.17,5
+2025-03-07,Stainless Steel Water Bottle,Home Goods,East,6,210,119.91,90.09,6
+2025-03-07,Noise Canceling Headphones,Electronics,North,2,560,322.43,237.57,1
+2025-03-07,Smart Earbuds Pro,Electronics,East,13,1950,855.86,1094.14,9
+2025-03-08,Standing Desk Converter,Home Goods,East,11,3190,1660.5,1529.5,9
+2025-03-08,Running Shoes Ultra,Apparel,North,5,700,332.02,367.98,4
+2025-03-08,Classic Denim Jacket,Apparel,Central,4,380,171.96,208.04,3
+2025-03-08,Smart Earbuds Pro,Electronics,East,14,2100,940.03,1159.97,10
+2025-03-08,Mechanical Gaming Keyboard,Electronics,Central,4,480,261.32,218.68,4
+2025-03-08,Classic Denim Jacket,Apparel,Central,11,1045,473.92,571.08,7
+2025-03-09,Pro Laptop 15,Electronics,South,5,6000,4286.62,1713.38,4
+2025-03-09,Stainless Steel Water Bottle,Home Goods,East,1,35,25.16,9.84,1
+2025-03-09,Running Shoes Ultra,Apparel,North,3,420,218.34,201.66,3
+2025-03-09,Smart Earbuds Pro,Electronics,Central,4,600,281.93,318.07,3
+2025-03-10,Stainless Steel Water Bottle,Home Goods,East,12,420,163.6,256.4,14
+2025-03-10,Classic Denim Jacket,Apparel,North,15,1425,607.37,817.63,11
+2025-03-10,Classic Denim Jacket,Apparel,North,11,1045,448.67,596.33,10
+2025-03-11,Noise Canceling Headphones,Electronics,Central,8,2240,1143.64,1096.36,6
+2025-03-11,Standing Desk Converter,Home Goods,North,6,1740,924.35,815.65,5
+2025-03-11,Classic Denim Jacket,Apparel,West,9,855,395.02,459.98,6
+2025-03-11,Running Shoes Ultra,Apparel,Central,1,140,65.35,74.65,1
+2025-03-11,Organic Cotton Hoodie,Apparel,South,13,1105,406.5,698.5,11
+2025-03-12,Noise Canceling Headphones,Electronics,West,3,840,430.81,409.19,2
+2025-03-12,Organic Cotton Hoodie,Apparel,Central,9,765,312.5,452.5,9
+2025-03-13,Running Shoes Ultra,Apparel,North,7,980,425.84,554.16,8
+2025-03-13,Stainless Steel Water Bottle,Home Goods,Central,7,245,114.8,130.2,7
+2025-03-14,Mechanical Gaming Keyboard,Electronics,North,7,840,390.94,449.06,6
+2025-03-14,Classic Denim Jacket,Apparel,West,14,1330,596.03,733.97,12
+2025-03-14,Running Shoes Ultra,Apparel,North,4,560,264.61,295.39,3
+2025-03-14,Smart Earbuds Pro,Electronics,West,14,2100,928.96,1171.04,12
+2025-03-14,Stainless Steel Water Bottle,Home Goods,South,2,70,51.97,18.03,1
+2025-03-15,Organic Cotton Hoodie,Apparel,East,6,510,217.73,292.27,6
+2025-03-15,Ergonomic Office Chair,Home Goods,South,2,700,371.59,328.41,1
+2025-03-15,Classic Denim Jacket,Apparel,South,13,1235,559.16,675.84,9
+2025-03-15,Noise Canceling Headphones,Electronics,West,13,3640,1850.37,1789.63,12
+2025-03-15,Classic Denim Jacket,Apparel,Central,6,570,283.89,286.11,6
+2025-03-15,Ergonomic Office Chair,Home Goods,West,2,700,386.1,313.9,2
+2025-03-16,Classic Denim Jacket,Apparel,North,6,570,267.83,302.17,5
+2025-03-16,Noise Canceling Headphones,Electronics,North,1,280,161.59,118.41,1
+2025-03-16,Smart Earbuds Pro,Electronics,Central,10,1500,677.82,822.18,9
+2025-03-16,Standing Desk Converter,Home Goods,North,8,2320,1245.91,1074.09,7
+2025-03-17,Stainless Steel Water Bottle,Home Goods,Central,8,280,123.56,156.44,9
+2025-03-17,Noise Canceling Headphones,Electronics,North,13,3640,1865.46,1774.54,11
+2025-03-17,Smart Earbuds Pro,Electronics,Central,11,1650,727.77,922.23,9
+2025-03-18,Noise Canceling Headphones,Electronics,Central,9,2520,1292.44,1227.56,7
+2025-03-18,Mechanical Gaming Keyboard,Electronics,West,7,840,424.85,415.15,7
+2025-03-18,Pro Laptop 15,Electronics,East,2,2400,1719.84,680.16,1
+2025-03-18,Running Shoes Ultra,Apparel,East,5,700,337.57,362.43,5
+2025-03-18,Classic Denim Jacket,Apparel,South,6,570,248.67,321.33,6
+2025-03-19,Mechanical Gaming Keyboard,Electronics,West,3,360,196.78,163.22,3
+2025-03-19,Mechanical Gaming Keyboard,Electronics,Central,7,840,418.96,421.04,6
+2025-03-19,Ergonomic Office Chair,Home Goods,Central,2,700,394.07,305.93,1
+2025-03-19,Stainless Steel Water Bottle,Home Goods,North,6,210,90.9,119.1,7
+2025-03-20,Noise Canceling Headphones,Electronics,South,4,1120,610.0,510.0,3
+2025-03-20,Mechanical Gaming Keyboard,Electronics,North,9,1080,534.69,545.31,10
+2025-03-20,Standing Desk Converter,Home Goods,North,11,3190,1670.15,1519.85,11
+2025-03-20,Ergonomic Office Chair,Home Goods,Central,7,2450,1271.94,1178.06,5
+2025-03-21,Ergonomic Office Chair,Home Goods,West,1,350,203.49,146.51,1
+2025-03-21,Organic Cotton Hoodie,Apparel,West,10,850,317.82,532.18,10
+2025-03-21,Noise Canceling Headphones,Electronics,South,9,2520,1275.76,1244.24,10
+2025-03-21,Noise Canceling Headphones,Electronics,South,6,1680,875.52,804.48,5
+2025-03-21,Noise Canceling Headphones,Electronics,West,13,3640,1837.68,1802.32,11
+2025-03-21,Standing Desk Converter,Home Goods,West,3,870,491.76,378.24,3
+2025-03-22,Mechanical Gaming Keyboard,Electronics,North,11,1320,631.63,688.37,9
+2025-03-22,Smart Earbuds Pro,Electronics,Central,14,2100,920.61,1179.39,10
+2025-03-22,Ergonomic Office Chair,Home Goods,East,8,2800,1485.74,1314.26,6
+2025-03-23,Smart Earbuds Pro,Electronics,South,14,2100,935.3,1164.7,12
+2025-03-23,Pro Laptop 15,Electronics,West,1,1200,872.84,327.16,1
+2025-03-23,Running Shoes Ultra,Apparel,North,6,840,375.1,464.9,5
+2025-03-23,Smart Earbuds Pro,Electronics,East,13,1950,856.57,1093.43,9
+2025-03-23,Noise Canceling Headphones,Electronics,South,13,3640,1856.75,1783.25,12
+2025-03-24,Smart Earbuds Pro,Electronics,North,5,750,339.7,410.3,3
+2025-03-24,Classic Denim Jacket,Apparel,Central,7,665,290.0,375.0,5
+2025-03-25,Smart Earbuds Pro,Electronics,North,4,600,283.89,316.11,4
+2025-03-25,Noise Canceling Headphones,Electronics,North,2,560,322.65,237.35,1
+2025-03-25,Standing Desk Converter,Home Goods,North,11,3190,1678.19,1511.81,9
+2025-03-25,Ergonomic Office Chair,Home Goods,East,7,2450,1265.07,1184.93,6
+2025-03-26,Running Shoes Ultra,Apparel,South,11,1540,695.07,844.93,10
+2025-03-26,Stainless Steel Water Bottle,Home Goods,North,9,315,137.48,177.52,9
+2025-03-26,Standing Desk Converter,Home Goods,Central,1,290,172.57,117.43,1
+2025-03-26,Running Shoes Ultra,Apparel,East,5,700,338.63,361.37,4
+2025-03-26,Smart Earbuds Pro,Electronics,East,4,600,297.98,302.02,4
+2025-03-26,Classic Denim Jacket,Apparel,East,3,285,127.0,158.0,2
+2025-03-27,Noise Canceling Headphones,Electronics,West,11,3080,1553.2,1526.8,8
+2025-03-27,Noise Canceling Headphones,Electronics,North,5,1400,714.07,685.93,5
+2025-03-27,Pro Laptop 15,Electronics,East,15,18000,12768.95,5231.05,13
+2025-03-28,Noise Canceling Headphones,Electronics,East,1,280,178.9,101.1,1
+2025-03-28,Stainless Steel Water Bottle,Home Goods,North,14,490,202.51,287.49,11
+2025-03-28,Stainless Steel Water Bottle,Home Goods,West,15,525,203.0,322.0,13
+2025-03-28,Running Shoes Ultra,Apparel,East,3,420,207.33,212.67,2
+2025-03-28,Standing Desk Converter,Home Goods,East,13,3770,1958.72,1811.28,11
+2025-03-28,Running Shoes Ultra,Apparel,Central,14,1960,853.12,1106.88,11
+2025-03-29,Smart Earbuds Pro,Electronics,East,11,1650,733.3,916.7,10
+2025-03-29,Running Shoes Ultra,Apparel,South,12,1680,744.98,935.02,11
+2025-03-30,Classic Denim Jacket,Apparel,West,5,475,233.78,241.22,5
+2025-03-30,Pro Laptop 15,Electronics,North,11,13200,9383.69,3816.31,9
+2025-03-30,Ergonomic Office Chair,Home Goods,North,3,1050,583.19,466.81,3
+2025-03-30,Noise Canceling Headphones,Electronics,North,3,840,428.03,411.97,3
+2025-03-31,Stainless Steel Water Bottle,Home Goods,West,10,350,126.46,223.54,7
+2025-03-31,Noise Canceling Headphones,Electronics,East,6,1680,864.98,815.02,4
+2025-03-31,Ergonomic Office Chair,Home Goods,Central,6,2100,1102.91,997.09,6
+2025-03-31,Organic Cotton Hoodie,Apparel,North,1,85,68.11,16.89,1
+2025-04-01,Standing Desk Converter,Home Goods,North,5,1450,789.87,660.13,5
+2025-04-01,Organic Cotton Hoodie,Apparel,Central,5,425,186.23,238.77,5
+2025-04-01,Organic Cotton Hoodie,Apparel,North,3,255,133.38,121.62,2
+2025-04-01,Noise Canceling Headphones,Electronics,North,13,3640,1855.69,1784.31,14
+2025-04-01,Stainless Steel Water Bottle,Home Goods,East,12,420,151.92,268.08,11
+2025-04-02,Ergonomic Office Chair,Home Goods,South,13,4550,2361.27,2188.73,10
+2025-04-02,Organic Cotton Hoodie,Apparel,South,4,340,160.57,179.43,2
+2025-04-02,Standing Desk Converter,Home Goods,Central,6,1740,926.03,813.97,7
+2025-04-02,Ergonomic Office Chair,Home Goods,Central,15,5250,2708.88,2541.12,12
+2025-04-03,Standing Desk Converter,Home Goods,West,13,3770,1973.42,1796.58,12
+2025-04-03,Ergonomic Office Chair,Home Goods,East,11,3850,1988.34,1861.66,10
+2025-04-03,Standing Desk Converter,Home Goods,East,3,870,494.51,375.49,3
+2025-04-03,Classic Denim Jacket,Apparel,South,13,1235,568.48,666.52,11
+2025-04-03,Pro Laptop 15,Electronics,North,9,10800,7661.89,3138.11,7
+2025-04-04,Organic Cotton Hoodie,Apparel,East,9,765,315.27,449.73,10
+2025-04-04,Mechanical Gaming Keyboard,Electronics,South,11,1320,653.04,666.96,9
+2025-04-04,Mechanical Gaming Keyboard,Electronics,Central,9,1080,504.2,575.8,9
+2025-04-04,Classic Denim Jacket,Apparel,Central,3,285,132.7,152.3,3
+2025-04-05,Stainless Steel Water Bottle,Home Goods,Central,1,35,54.14,-19.14,1
+2025-04-05,Pro Laptop 15,Electronics,Central,5,6000,4284.3,1715.7,5
+2025-04-05,Running Shoes Ultra,Apparel,Central,11,1540,666.36,873.64,12
+2025-04-05,Standing Desk Converter,Home Goods,East,11,3190,1698.05,1491.95,10
+2025-04-05,Running Shoes Ultra,Apparel,East,8,1120,488.28,631.72,5
+2025-04-05,Noise Canceling Headphones,Electronics,West,8,2240,1145.9,1094.1,6
+2025-04-06,Stainless Steel Water Bottle,Home Goods,East,12,420,193.46,226.54,10
+2025-04-06,Running Shoes Ultra,Apparel,South,13,1820,801.67,1018.33,12
+2025-04-06,Stainless Steel Water Bottle,Home Goods,South,8,280,106.51,173.49,7
+2025-04-07,Smart Earbuds Pro,Electronics,North,5,750,372.54,377.46,5
+2025-04-07,Running Shoes Ultra,Apparel,South,14,1960,885.6,1074.4,15
+2025-04-07,Classic Denim Jacket,Apparel,East,4,380,199.34,180.66,3
+2025-04-08,Noise Canceling Headphones,Electronics,West,15,4200,2118.88,2081.12,10
+2025-04-08,Running Shoes Ultra,Apparel,Central,8,1120,528.5,591.5,6
+2025-04-08,Stainless Steel Water Bottle,Home Goods,North,1,35,29.66,5.34,1
+2025-04-08,Noise Canceling Headphones,Electronics,East,9,2520,1265.37,1254.63,6
+2025-04-08,Ergonomic Office Chair,Home Goods,East,12,4200,2181.46,2018.54,10
+2025-04-08,Pro Laptop 15,Electronics,West,1,1200,880.66,319.34,1
+2025-04-09,Mechanical Gaming Keyboard,Electronics,North,7,840,412.69,427.31,7
+2025-04-09,Mechanical Gaming Keyboard,Electronics,Central,11,1320,637.5,682.5,8
+2025-04-09,Smart Earbuds Pro,Electronics,West,6,900,430.77,469.23,5
+2025-04-09,Stainless Steel Water Bottle,Home Goods,South,4,140,80.11,59.89,3
+2025-04-09,Pro Laptop 15,Electronics,North,1,1200,861.17,338.83,1
+2025-04-09,Noise Canceling Headphones,Electronics,Central,8,2240,1131.7,1108.3,9
+2025-04-10,Stainless Steel Water Bottle,Home Goods,Central,6,210,84.31,125.69,7
+2025-04-10,Mechanical Gaming Keyboard,Electronics,Central,6,720,357.83,362.17,5
+2025-04-10,Noise Canceling Headphones,Electronics,Central,5,1400,726.37,673.63,3
+2025-04-11,Smart Earbuds Pro,Electronics,West,3,450,213.85,236.15,3
+2025-04-11,Pro Laptop 15,Electronics,Central,2,2400,1716.95,683.05,2
+2025-04-11,Classic Denim Jacket,Apparel,Central,1,95,77.46,17.54,1
+2025-04-11,Ergonomic Office Chair,Home Goods,Central,3,1050,577.45,472.55,3
+2025-04-12,Ergonomic Office Chair,Home Goods,South,1,350,210.77,139.23,1
+2025-04-12,Organic Cotton Hoodie,Apparel,North,2,170,79.12,90.88,1
+2025-04-12,Organic Cotton Hoodie,Apparel,West,3,255,129.87,125.13,3
+2025-04-12,Pro Laptop 15,Electronics,South,3,3600,2564.33,1035.67,2
+2025-04-12,Noise Canceling Headphones,Electronics,Central,2,560,299.12,260.88,1
+2025-04-13,Stainless Steel Water Bottle,Home Goods,Central,2,70,59.41,10.59,2
+2025-04-13,Mechanical Gaming Keyboard,Electronics,Central,2,240,123.65,116.35,1
+2025-04-13,Standing Desk Converter,Home Goods,East,1,290,197.37,92.63,1
+2025-04-13,Mechanical Gaming Keyboard,Electronics,South,4,480,256.72,223.28,3
+2025-04-13,Stainless Steel Water Bottle,Home Goods,Central,5,175,107.05,67.95,5
+2025-04-13,Mechanical Gaming Keyboard,Electronics,North,3,360,200.45,159.55,2
+2025-04-14,Stainless Steel Water Bottle,Home Goods,South,1,35,18.89,16.11,1
+2025-04-14,Smart Earbuds Pro,Electronics,East,5,750,349.91,400.09,4
+2025-04-14,Noise Canceling Headphones,Electronics,South,1,280,182.26,97.74,1
+2025-04-14,Standing Desk Converter,Home Goods,East,1,290,159.92,130.08,1
+2025-04-14,Organic Cotton Hoodie,Apparel,South,1,85,65.14,19.86,1
+2025-04-15,Pro Laptop 15,Electronics,North,2,2400,1719.86,680.14,1
+2025-04-15,Ergonomic Office Chair,Home Goods,North,3,1050,589.01,460.99,2
+2025-04-15,Noise Canceling Headphones,Electronics,West,3,840,433.98,406.02,3
+2025-04-16,Mechanical Gaming Keyboard,Electronics,North,5,600,314.59,285.41,5
+2025-04-16,Organic Cotton Hoodie,Apparel,Central,4,340,157.54,182.46,4
+2025-04-16,Ergonomic Office Chair,Home Goods,West,5,1750,942.69,807.31,5
+2025-04-16,Pro Laptop 15,Electronics,West,4,4800,3427.29,1372.71,4
+2025-04-17,Pro Laptop 15,Electronics,North,1,1200,880.56,319.44,1
+2025-04-17,Stainless Steel Water Bottle,Home Goods,East,2,70,73.51,-3.51,1
+2025-04-17,Noise Canceling Headphones,Electronics,South,4,1120,587.69,532.31,3
+2025-04-17,Smart Earbuds Pro,Electronics,East,1,150,102.9,47.1,1
+2025-04-18,Pro Laptop 15,Electronics,East,4,4800,3418.28,1381.72,4
+2025-04-18,Organic Cotton Hoodie,Apparel,South,3,255,133.53,121.47,3
+2025-04-18,Running Shoes Ultra,Apparel,Central,2,280,128.9,151.1,2
+2025-04-19,Ergonomic Office Chair,Home Goods,West,2,700,407.11,292.89,1
+2025-04-19,Running Shoes Ultra,Apparel,South,2,280,158.92,121.08,2
+2025-04-19,Mechanical Gaming Keyboard,Electronics,Central,4,480,250.78,229.22,3
+2025-04-20,Organic Cotton Hoodie,Apparel,North,3,255,100.32,154.68,2
+2025-04-20,Running Shoes Ultra,Apparel,Central,5,700,345.28,354.72,5
+2025-04-20,Mechanical Gaming Keyboard,Electronics,North,3,360,211.23,148.77,2
+2025-04-20,Classic Denim Jacket,Apparel,South,1,95,88.08,6.92,1
+2025-04-21,Classic Denim Jacket,Apparel,East,2,190,116.59,73.41,2
+2025-04-21,Standing Desk Converter,Home Goods,South,4,1160,616.14,543.86,4
+2025-04-21,Smart Earbuds Pro,Electronics,Central,2,300,158.77,141.23,1
+2025-04-21,Classic Denim Jacket,Apparel,North,1,95,82.29,12.71,1
+2025-04-21,Organic Cotton Hoodie,Apparel,Central,3,255,101.74,153.26,2
+2025-04-22,Noise Canceling Headphones,Electronics,North,11,3080,1554.24,1525.76,10
+2025-04-22,Smart Earbuds Pro,Electronics,Central,8,1200,561.39,638.61,7
+2025-04-22,Standing Desk Converter,Home Goods,West,8,2320,1230.38,1089.62,7
+2025-04-22,Mechanical Gaming Keyboard,Electronics,North,7,840,401.45,438.55,4
+2025-04-22,Organic Cotton Hoodie,Apparel,Central,2,170,67.04,102.96,1
+2025-04-22,Smart Earbuds Pro,Electronics,Central,1,150,112.06,37.94,1
+2025-04-23,Pro Laptop 15,Electronics,East,7,8400,5963.1,2436.9,5
+2025-04-23,Running Shoes Ultra,Apparel,East,15,2100,922.21,1177.79,17
+2025-04-23,Running Shoes Ultra,Apparel,West,2,280,155.72,124.28,2
+2025-04-23,Standing Desk Converter,Home Goods,South,11,3190,1693.71,1496.29,8
+2025-04-23,Standing Desk Converter,Home Goods,West,9,2610,1360.73,1249.27,10
+2025-04-24,Pro Laptop 15,Electronics,East,8,9600,6835.31,2764.69,7
+2025-04-24,Standing Desk Converter,Home Goods,West,14,4060,2115.33,1944.67,13
+2025-04-25,Mechanical Gaming Keyboard,Electronics,South,15,1800,869.38,930.62,16
+2025-04-25,Pro Laptop 15,Electronics,West,10,12000,8539.47,3460.53,11
+2025-04-25,Pro Laptop 15,Electronics,South,4,4800,3408.03,1391.97,3
+2025-04-26,Classic Denim Jacket,Apparel,North,4,380,198.32,181.68,3
+2025-04-26,Organic Cotton Hoodie,Apparel,Central,4,340,158.95,181.05,4
+2025-04-26,Ergonomic Office Chair,Home Goods,Central,5,1750,915.54,834.46,5
+2025-04-26,Classic Denim Jacket,Apparel,East,10,950,431.91,518.09,10
+2025-04-26,Stainless Steel Water Bottle,Home Goods,South,5,175,104.43,70.57,5
+2025-04-27,Organic Cotton Hoodie,Apparel,West,5,425,167.38,257.62,4
+2025-04-27,Classic Denim Jacket,Apparel,South,11,1045,475.54,569.46,10
+2025-04-27,Pro Laptop 15,Electronics,East,11,13200,9385.21,3814.79,12
+2025-04-27,Stainless Steel Water Bottle,Home Goods,West,7,245,95.71,149.29,6
+2025-04-27,Standing Desk Converter,Home Goods,West,4,1160,643.22,516.78,3
+2025-04-27,Ergonomic Office Chair,Home Goods,West,15,5250,2707.59,2542.41,13
+2025-04-28,Standing Desk Converter,Home Goods,Central,3,870,472.48,397.52,2
+2025-04-28,Stainless Steel Water Bottle,Home Goods,North,15,525,205.24,319.76,13
+2025-04-28,Standing Desk Converter,Home Goods,South,1,290,167.08,122.92,1
+2025-04-28,Classic Denim Jacket,Apparel,North,14,1330,568.28,761.72,15
+2025-04-28,Classic Denim Jacket,Apparel,Central,4,380,186.57,193.43,4
+2025-04-29,Mechanical Gaming Keyboard,Electronics,North,4,480,267.17,212.83,4
+2025-04-29,Smart Earbuds Pro,Electronics,West,15,2250,990.92,1259.08,15
+2025-04-29,Organic Cotton Hoodie,Apparel,West,15,1275,465.77,809.23,12
+2025-04-29,Mechanical Gaming Keyboard,Electronics,West,8,960,469.01,490.99,7
+2025-04-30,Stainless Steel Water Bottle,Home Goods,Central,15,525,207.38,317.62,11
+2025-04-30,Noise Canceling Headphones,Electronics,East,15,4200,2114.14,2085.86,12
+2025-04-30,Pro Laptop 15,Electronics,Central,14,16800,11914.96,4885.04,10
+2025-04-30,Mechanical Gaming Keyboard,Electronics,Central,15,1800,856.28,943.72,15
+2025-05-01,Ergonomic Office Chair,Home Goods,South,6,2100,1095.35,1004.65,5
+2025-05-01,Organic Cotton Hoodie,Apparel,West,9,765,304.46,460.54,9
+2025-05-01,Mechanical Gaming Keyboard,Electronics,West,12,1440,693.88,746.12,11
+2025-05-01,Ergonomic Office Chair,Home Goods,East,3,1050,551.3,498.7,2
+2025-05-02,Standing Desk Converter,Home Goods,North,9,2610,1356.52,1253.48,10
+2025-05-02,Pro Laptop 15,Electronics,North,7,8400,5961.19,2438.81,7
+2025-05-02,Smart Earbuds Pro,Electronics,South,1,150,79.84,70.16,1
+2025-05-03,Classic Denim Jacket,Apparel,Central,15,1425,626.74,798.26,14
+2025-05-03,Pro Laptop 15,Electronics,Central,9,10800,7673.51,3126.49,6
+2025-05-04,Standing Desk Converter,Home Goods,East,1,290,177.6,112.4,1
+2025-05-04,Running Shoes Ultra,Apparel,South,2,280,166.31,113.69,1
+2025-05-04,Organic Cotton Hoodie,Apparel,South,10,850,328.69,521.31,11
+2025-05-04,Mechanical Gaming Keyboard,Electronics,West,2,240,131.79,108.21,1
+2025-05-05,Organic Cotton Hoodie,Apparel,South,5,425,185.78,239.22,5
+2025-05-05,Pro Laptop 15,Electronics,North,7,8400,5972.07,2427.93,6
+2025-05-05,Pro Laptop 15,Electronics,North,12,14400,10212.71,4187.29,11
+2025-05-05,Running Shoes Ultra,Apparel,East,10,1400,648.98,751.02,11
+2025-05-05,Standing Desk Converter,Home Goods,North,4,1160,614.51,545.49,4
+2025-05-05,Classic Denim Jacket,Apparel,West,5,475,207.1,267.9,3
+2025-05-06,Standing Desk Converter,Home Goods,Central,11,3190,1656.48,1533.52,12
+2025-05-06,Stainless Steel Water Bottle,Home Goods,North,4,140,79.42,60.58,4
+2025-05-06,Running Shoes Ultra,Apparel,North,5,700,312.31,387.69,4
+2025-05-06,Running Shoes Ultra,Apparel,Central,6,840,382.27,457.73,6
+2025-05-07,Standing Desk Converter,Home Goods,East,1,290,159.4,130.6,1
+2025-05-07,Smart Earbuds Pro,Electronics,East,10,1500,689.61,810.39,11
+2025-05-08,Stainless Steel Water Bottle,Home Goods,North,11,385,149.3,235.7,13
+2025-05-08,Noise Canceling Headphones,Electronics,South,6,1680,869.89,810.11,5
+2025-05-08,Ergonomic Office Chair,Home Goods,Central,11,3850,2002.1,1847.9,11
+2025-05-08,Mechanical Gaming Keyboard,Electronics,South,12,1440,668.31,771.69,10
+2025-05-08,Running Shoes Ultra,Apparel,South,12,1680,742.53,937.47,10
+2025-05-09,Pro Laptop 15,Electronics,East,8,9600,6821.2,2778.8,6
+2025-05-09,Ergonomic Office Chair,Home Goods,North,3,1050,564.39,485.61,2
+2025-05-10,Running Shoes Ultra,Apparel,North,1,140,69.03,70.97,1
+2025-05-10,Classic Denim Jacket,Apparel,Central,13,1235,539.6,695.4,11
+2025-05-10,Mechanical Gaming Keyboard,Electronics,West,7,840,425.06,414.94,7
+2025-05-10,Standing Desk Converter,Home Goods,South,10,2900,1528.45,1371.55,10
+2025-05-10,Ergonomic Office Chair,Home Goods,South,5,1750,918.55,831.45,4
+2025-05-10,Smart Earbuds Pro,Electronics,South,7,1050,472.42,577.58,5
+2025-05-11,Stainless Steel Water Bottle,Home Goods,East,4,140,85.44,54.56,3
+2025-05-11,Classic Denim Jacket,Apparel,South,8,760,329.81,430.19,6
+2025-05-12,Stainless Steel Water Bottle,Home Goods,Central,7,245,125.18,119.82,6
+2025-05-12,Stainless Steel Water Bottle,Home Goods,West,14,490,210.06,279.94,14
+2025-05-12,Classic Denim Jacket,Apparel,South,5,475,219.43,255.57,5
+2025-05-12,Organic Cotton Hoodie,Apparel,West,6,510,192.99,317.01,5
+2025-05-12,Stainless Steel Water Bottle,Home Goods,East,12,420,180.27,239.73,11
+2025-05-13,Organic Cotton Hoodie,Apparel,East,7,595,227.61,367.39,7
+2025-05-13,Stainless Steel Water Bottle,Home Goods,North,15,525,210.37,314.63,14
+2025-05-13,Standing Desk Converter,Home Goods,South,11,3190,1689.54,1500.46,7
+2025-05-13,Noise Canceling Headphones,Electronics,South,8,2240,1160.9,1079.1,8
+2025-05-13,Smart Earbuds Pro,Electronics,West,11,1650,742.47,907.53,11
+2025-05-13,Organic Cotton Hoodie,Apparel,East,11,935,341.94,593.06,10
+2025-05-14,Smart Earbuds Pro,Electronics,West,10,1500,676.57,823.43,9
+2025-05-14,Standing Desk Converter,Home Goods,West,9,2610,1356.65,1253.35,10
+2025-05-14,Standing Desk Converter,Home Goods,Central,11,3190,1696.15,1493.85,8
+2025-05-14,Organic Cotton Hoodie,Apparel,East,3,255,124.11,130.89,2
+2025-05-14,Running Shoes Ultra,Apparel,East,13,1820,804.37,1015.63,9
+2025-05-15,Organic Cotton Hoodie,Apparel,Central,12,1020,388.35,631.65,11
+2025-05-15,Classic Denim Jacket,Apparel,South,8,760,341.84,418.16,7
+2025-05-15,Classic Denim Jacket,Apparel,Central,3,285,140.52,144.48,2
+2025-05-15,Smart Earbuds Pro,Electronics,East,7,1050,501.42,548.58,5
+2025-05-16,Stainless Steel Water Bottle,Home Goods,East,6,210,97.49,112.51,4
+2025-05-16,Noise Canceling Headphones,Electronics,East,8,2240,1129.39,1110.61,8
+2025-05-16,Noise Canceling Headphones,Electronics,East,2,560,298.51,261.49,2
+2025-05-17,Pro Laptop 15,Electronics,East,11,13200,9359.92,3840.08,12
+2025-05-17,Organic Cotton Hoodie,Apparel,Central,3,255,119.84,135.16,2
+2025-05-18,Noise Canceling Headphones,Electronics,South,13,3640,1843.23,1796.77,10
+2025-05-18,Running Shoes Ultra,Apparel,West,1,140,98.18,41.82,1
+2025-05-18,Noise Canceling Headphones,Electronics,Central,7,1960,1002.5,957.5,7
+2025-05-18,Organic Cotton Hoodie,Apparel,East,13,1105,426.67,678.33,14
+2025-05-18,Classic Denim Jacket,Apparel,North,13,1235,564.24,670.76,10
+2025-05-19,Organic Cotton Hoodie,Apparel,West,2,170,76.81,93.19,2
+2025-05-19,Standing Desk Converter,Home Goods,East,10,2900,1522.49,1377.51,8
+2025-05-19,Smart Earbuds Pro,Electronics,East,6,900,433.05,466.95,6
+2025-05-19,Mechanical Gaming Keyboard,Electronics,Central,10,1200,558.81,641.19,7
+2025-05-20,Organic Cotton Hoodie,Apparel,East,2,170,73.24,96.76,2
+2025-05-20,Standing Desk Converter,Home Goods,West,7,2030,1081.84,948.16,6
+2025-05-21,Ergonomic Office Chair,Home Goods,West,11,3850,2009.18,1840.82,12
+2025-05-21,Ergonomic Office Chair,Home Goods,Central,3,1050,567.03,482.97,2
+2025-05-21,Stainless Steel Water Bottle,Home Goods,West,10,350,127.41,222.59,8
+2025-05-21,Pro Laptop 15,Electronics,West,3,3600,2563.78,1036.22,2
+2025-05-21,Standing Desk Converter,Home Goods,Central,11,3190,1677.27,1512.73,11
+2025-05-22,Noise Canceling Headphones,Electronics,West,3,840,428.72,411.28,2
+2025-05-22,Organic Cotton Hoodie,Apparel,East,1,85,47.37,37.63,1
+2025-05-22,Ergonomic Office Chair,Home Goods,West,10,3500,1838.41,1661.59,10
+2025-05-22,Standing Desk Converter,Home Goods,Central,2,580,330.77,249.23,1
+2025-05-22,Standing Desk Converter,Home Goods,East,9,2610,1392.02,1217.98,6
+2025-05-23,Standing Desk Converter,Home Goods,South,7,2030,1059.61,970.39,7
+2025-05-23,Organic Cotton Hoodie,Apparel,East,14,1190,469.97,720.03,12
+2025-05-23,Stainless Steel Water Bottle,Home Goods,North,8,280,139.94,140.06,6
+2025-05-23,Organic Cotton Hoodie,Apparel,South,13,1105,428.19,676.81,13
+2025-05-23,Classic Denim Jacket,Apparel,West,3,285,152.73,132.27,3
+2025-05-24,Pro Laptop 15,Electronics,Central,6,7200,5128.95,2071.05,5
+2025-05-24,Ergonomic Office Chair,Home Goods,East,12,4200,2178.17,2021.83,11
+2025-05-24,Standing Desk Converter,Home Goods,North,3,870,498.32,371.68,3
+2025-05-25,Mechanical Gaming Keyboard,Electronics,South,12,1440,703.97,736.03,9
+2025-05-25,Stainless Steel Water Bottle,Home Goods,South,13,455,198.96,256.04,11
+2025-05-26,Classic Denim Jacket,Apparel,East,11,1045,463.64,581.36,10
+2025-05-26,Smart Earbuds Pro,Electronics,West,9,1350,623.74,726.26,9
+2025-05-26,Stainless Steel Water Bottle,Home Goods,West,8,280,115.73,164.27,5
+2025-05-27,Noise Canceling Headphones,Electronics,East,14,3920,1967.85,1952.15,13
+2025-05-27,Organic Cotton Hoodie,Apparel,West,14,1190,434.53,755.47,11
+2025-05-28,Stainless Steel Water Bottle,Home Goods,Central,10,350,130.88,219.12,11
+2025-05-28,Stainless Steel Water Bottle,Home Goods,North,1,35,21.48,13.52,1
+2025-05-28,Noise Canceling Headphones,Electronics,North,2,560,326.82,233.18,1
+2025-05-28,Noise Canceling Headphones,Electronics,North,7,1960,994.1,965.9,7
+2025-05-29,Mechanical Gaming Keyboard,Electronics,South,14,1680,816.97,863.03,11
+2025-05-29,Stainless Steel Water Bottle,Home Goods,East,2,70,45.73,24.27,2
+2025-05-29,Ergonomic Office Chair,Home Goods,North,7,2450,1293.15,1156.85,7
+2025-05-30,Running Shoes Ultra,Apparel,North,12,1680,729.28,950.72,9
+2025-05-30,Smart Earbuds Pro,Electronics,South,10,1500,665.18,834.82,10
+2025-05-30,Pro Laptop 15,Electronics,North,12,14400,10220.46,4179.54,9
+2025-05-31,Ergonomic Office Chair,Home Goods,West,2,700,375.3,324.7,1
+2025-05-31,Smart Earbuds Pro,Electronics,North,6,900,411.54,488.46,5
+2025-05-31,Running Shoes Ultra,Apparel,South,11,1540,709.68,830.32,8
+2025-05-31,Standing Desk Converter,Home Goods,Central,1,290,182.46,107.54,1
+2025-05-31,Stainless Steel Water Bottle,Home Goods,South,11,385,170.67,214.33,12
+2025-06-01,Noise Canceling Headphones,Electronics,South,2,560,325.35,234.65,1
+2025-06-01,Smart Earbuds Pro,Electronics,Central,12,1800,802.28,997.72,14
+2025-06-01,Stainless Steel Water Bottle,Home Goods,South,4,140,65.46,74.54,2
+2025-06-01,Standing Desk Converter,Home Goods,Central,10,2900,1537.45,1362.55,8
+2025-06-01,Pro Laptop 15,Electronics,East,4,4800,3428.3,1371.7,3
+2025-06-01,Running Shoes Ultra,Apparel,East,11,1540,667.46,872.54,12
+2025-06-02,Noise Canceling Headphones,Electronics,West,2,560,295.85,264.15,2
+2025-06-02,Smart Earbuds Pro,Electronics,Central,15,2250,1024.0,1226.0,17
+2025-06-02,Stainless Steel Water Bottle,Home Goods,South,7,245,127.74,117.26,6
+2025-06-03,Standing Desk Converter,Home Goods,South,13,3770,1976.2,1793.8,15
+2025-06-03,Smart Earbuds Pro,Electronics,North,10,1500,658.04,841.96,8
+2025-06-03,Pro Laptop 15,Electronics,North,13,15600,11072.91,4527.09,10
+2025-06-03,Standing Desk Converter,Home Goods,West,7,2030,1086.58,943.42,5
+2025-06-04,Standing Desk Converter,Home Goods,Central,3,870,467.49,402.51,2
+2025-06-04,Standing Desk Converter,Home Goods,South,13,3770,1961.99,1808.01,11
+2025-06-04,Classic Denim Jacket,Apparel,North,5,475,236.44,238.56,5
+2025-06-04,Organic Cotton Hoodie,Apparel,North,4,340,128.88,211.12,3
+2025-06-04,Noise Canceling Headphones,Electronics,Central,10,2800,1407.48,1392.52,10
+2025-06-04,Ergonomic Office Chair,Home Goods,North,1,350,216.86,133.14,1
+2025-06-05,Noise Canceling Headphones,Electronics,East,9,2520,1288.28,1231.72,10
+2025-06-05,Mechanical Gaming Keyboard,Electronics,South,6,720,340.71,379.29,6
+2025-06-05,Mechanical Gaming Keyboard,Electronics,North,13,1560,760.5,799.5,11
+2025-06-06,Mechanical Gaming Keyboard,Electronics,Central,2,240,126.83,113.17,2
+2025-06-06,Smart Earbuds Pro,Electronics,West,8,1200,547.99,652.01,5
+2025-06-06,Classic Denim Jacket,Apparel,South,6,570,252.08,317.92,6
+2025-06-06,Classic Denim Jacket,Apparel,North,4,380,198.34,181.66,2
+2025-06-06,Pro Laptop 15,Electronics,South,1,1200,876.23,323.77,1
+2025-06-07,Ergonomic Office Chair,Home Goods,North,9,3150,1661.14,1488.86,9
+2025-06-07,Running Shoes Ultra,Apparel,South,6,840,376.17,463.83,6
+2025-06-07,Stainless Steel Water Bottle,Home Goods,East,14,490,176.5,313.5,12
+2025-06-08,Pro Laptop 15,Electronics,South,4,4800,3441.2,1358.8,4
+2025-06-08,Running Shoes Ultra,Apparel,North,15,2100,925.93,1174.07,12
+2025-06-08,Mechanical Gaming Keyboard,Electronics,East,2,240,139.89,100.11,1
+2025-06-08,Organic Cotton Hoodie,Apparel,East,10,850,340.3,509.7,10
+2025-06-08,Organic Cotton Hoodie,Apparel,West,6,510,211.63,298.37,5
+2025-06-08,Organic Cotton Hoodie,Apparel,Central,13,1105,430.82,674.18,10
+2025-06-09,Pro Laptop 15,Electronics,South,9,10800,7670.59,3129.41,10
+2025-06-09,Pro Laptop 15,Electronics,East,1,1200,889.15,310.85,1
+2025-06-09,Mechanical Gaming Keyboard,Electronics,North,4,480,248.84,231.16,3
+2025-06-09,Noise Canceling Headphones,Electronics,North,3,840,457.02,382.98,2
+2025-06-09,Organic Cotton Hoodie,Apparel,Central,7,595,246.54,348.46,6
+2025-06-10,Classic Denim Jacket,Apparel,North,9,855,371.01,483.99,9
+2025-06-10,Smart Earbuds Pro,Electronics,Central,10,1500,657.8,842.2,10
+2025-06-11,Organic Cotton Hoodie,Apparel,East,5,425,193.29,231.71,5
+2025-06-11,Running Shoes Ultra,Apparel,East,6,840,385.37,454.63,4
+2025-06-11,Organic Cotton Hoodie,Apparel,South,13,1105,429.66,675.34,9
+2025-06-12,Ergonomic Office Chair,Home Goods,West,8,2800,1459.13,1340.87,6
+2025-06-12,Stainless Steel Water Bottle,Home Goods,South,8,280,114.87,165.13,6
+2025-06-13,Smart Earbuds Pro,Electronics,South,13,1950,880.87,1069.13,14
+2025-06-13,Classic Denim Jacket,Apparel,North,4,380,202.62,177.38,3
+2025-06-14,Organic Cotton Hoodie,Apparel,East,7,595,238.11,356.89,7
+2025-06-14,Mechanical Gaming Keyboard,Electronics,South,1,120,102.84,17.16,1
+2025-06-15,Standing Desk Converter,Home Goods,South,2,580,325.79,254.21,2
+2025-06-15,Ergonomic Office Chair,Home Goods,North,1,350,187.78,162.22,1
+2025-06-15,Organic Cotton Hoodie,Apparel,South,4,340,162.07,177.93,3
+2025-06-15,Smart Earbuds Pro,Electronics,Central,10,1500,666.65,833.35,11
+2025-06-15,Pro Laptop 15,Electronics,North,4,4800,3445.61,1354.39,3
+2025-06-15,Ergonomic Office Chair,Home Goods,North,15,5250,2743.13,2506.87,16
+2025-06-16,Pro Laptop 15,Electronics,West,1,1200,862.56,337.44,1
+2025-06-16,Running Shoes Ultra,Apparel,West,1,140,82.22,57.78,1
+2025-06-17,Organic Cotton Hoodie,Apparel,South,5,425,167.59,257.41,5
+2025-06-17,Pro Laptop 15,Electronics,Central,10,12000,8532.76,3467.24,10
+2025-06-17,Noise Canceling Headphones,Electronics,West,15,4200,2129.78,2070.22,10
+2025-06-17,Mechanical Gaming Keyboard,Electronics,West,3,360,188.87,171.13,3
+2025-06-18,Organic Cotton Hoodie,Apparel,Central,13,1105,395.88,709.12,11
+2025-06-18,Stainless Steel Water Bottle,Home Goods,West,9,315,148.16,166.84,7
+2025-06-18,Classic Denim Jacket,Apparel,Central,6,570,262.48,307.52,4
+2025-06-18,Stainless Steel Water Bottle,Home Goods,Central,4,140,54.32,85.68,4
+2025-06-18,Mechanical Gaming Keyboard,Electronics,North,13,1560,764.62,795.38,12
+2025-06-18,Classic Denim Jacket,Apparel,South,3,285,129.51,155.49,3
+2025-06-19,Standing Desk Converter,Home Goods,North,13,3770,1999.84,1770.16,10
+2025-06-19,Running Shoes Ultra,Apparel,East,15,2100,942.77,1157.23,16
+2025-06-19,Ergonomic Office Chair,Home Goods,South,10,3500,1819.31,1680.69,10
+2025-06-19,Stainless Steel Water Bottle,Home Goods,Central,1,35,48.66,-13.66,1
+2025-06-20,Classic Denim Jacket,Apparel,South,10,950,447.68,502.32,11
+2025-06-20,Noise Canceling Headphones,Electronics,Central,5,1400,712.9,687.1,3
+2025-06-20,Pro Laptop 15,Electronics,South,10,12000,8514.85,3485.15,9
+2025-06-20,Pro Laptop 15,Electronics,East,15,18000,12782.64,5217.36,16
+2025-06-20,Stainless Steel Water Bottle,Home Goods,South,15,525,221.11,303.89,17
+2025-06-20,Pro Laptop 15,Electronics,North,3,3600,2581.4,1018.6,3
+2025-06-21,Standing Desk Converter,Home Goods,East,2,580,321.81,258.19,2
+2025-06-21,Running Shoes Ultra,Apparel,Central,2,280,140.15,139.85,1
+2025-06-22,Running Shoes Ultra,Apparel,West,11,1540,679.28,860.72,11
+2025-06-22,Standing Desk Converter,Home Goods,Central,13,3770,1971.06,1798.94,13
+2025-06-22,Ergonomic Office Chair,Home Goods,West,5,1750,938.03,811.97,4
+2025-06-23,Pro Laptop 15,Electronics,Central,7,8400,5993.28,2406.72,7
+2025-06-23,Classic Denim Jacket,Apparel,North,3,285,152.11,132.89,3
+2025-06-23,Classic Denim Jacket,Apparel,South,11,1045,470.45,574.55,12
+2025-06-24,Stainless Steel Water Bottle,Home Goods,North,4,140,68.61,71.39,3
+2025-06-24,Smart Earbuds Pro,Electronics,East,8,1200,525.51,674.49,6
+2025-06-24,Smart Earbuds Pro,Electronics,East,5,750,365.42,384.58,5
+2025-06-25,Running Shoes Ultra,Apparel,West,12,1680,743.88,936.12,9
+2025-06-25,Running Shoes Ultra,Apparel,West,15,2100,922.04,1177.96,14
+2025-06-26,Noise Canceling Headphones,Electronics,Central,11,3080,1579.12,1500.88,8
+2025-06-26,Noise Canceling Headphones,Electronics,North,13,3640,1863.06,1776.94,11
+2025-06-27,Mechanical Gaming Keyboard,Electronics,North,2,240,130.38,109.62,2
+2025-06-27,Ergonomic Office Chair,Home Goods,North,9,3150,1667.38,1482.62,10
+2025-06-27,Stainless Steel Water Bottle,Home Goods,Central,10,350,165.2,184.8,10
+2025-06-27,Running Shoes Ultra,Apparel,South,10,1400,645.04,754.96,7
+2025-06-28,Stainless Steel Water Bottle,Home Goods,South,4,140,71.42,68.58,3
+2025-06-28,Standing Desk Converter,Home Goods,East,11,3190,1667.67,1522.33,9
+2025-06-29,Running Shoes Ultra,Apparel,Central,9,1260,582.79,677.21,6
+2025-06-29,Stainless Steel Water Bottle,Home Goods,North,7,245,92.94,152.06,7
+2025-06-30,Noise Canceling Headphones,Electronics,South,2,560,286.16,273.84,1
+2025-06-30,Mechanical Gaming Keyboard,Electronics,North,8,960,482.97,477.03,6
+2025-06-30,Running Shoes Ultra,Apparel,West,8,1120,525.27,594.73,6
+2025-06-30,Standing Desk Converter,Home Goods,West,3,870,471.7,398.3,2
+2025-06-30,Ergonomic Office Chair,Home Goods,West,1,350,196.85,153.15,1
+2025-06-30,Organic Cotton Hoodie,Apparel,East,10,850,307.77,542.23,10
+2025-07-01,Smart Earbuds Pro,Electronics,East,13,1950,874.37,1075.63,15
+2025-07-01,Classic Denim Jacket,Apparel,South,9,855,367.74,487.26,8
+2025-07-02,Running Shoes Ultra,Apparel,Central,11,1540,704.01,835.99,10
+2025-07-02,Organic Cotton Hoodie,Apparel,West,5,425,158.55,266.45,5
+2025-07-02,Pro Laptop 15,Electronics,Central,10,12000,8545.52,3454.48,11
+2025-07-02,Classic Denim Jacket,Apparel,South,2,190,127.72,62.28,1
+2025-07-02,Ergonomic Office Chair,Home Goods,South,13,4550,2353.67,2196.33,9
+2025-07-02,Smart Earbuds Pro,Electronics,West,4,600,309.88,290.12,4
+2025-07-03,Mechanical Gaming Keyboard,Electronics,East,15,1800,862.72,937.28,16
+2025-07-03,Smart Earbuds Pro,Electronics,West,9,1350,607.88,742.12,7
+2025-07-03,Mechanical Gaming Keyboard,Electronics,Central,8,960,486.27,473.73,5
+2025-07-03,Classic Denim Jacket,Apparel,Central,9,855,400.18,454.82,6
+2025-07-03,Ergonomic Office Chair,Home Goods,South,10,3500,1831.46,1668.54,10
+2025-07-03,Smart Earbuds Pro,Electronics,North,10,1500,690.08,809.92,10
+2025-07-04,Stainless Steel Water Bottle,Home Goods,West,5,175,82.24,92.76,4
+2025-07-04,Classic Denim Jacket,Apparel,West,1,95,52.75,42.25,1
+2025-07-04,Classic Denim Jacket,Apparel,Central,11,1045,476.21,568.79,7
+2025-07-04,Stainless Steel Water Bottle,Home Goods,South,1,35,50.56,-15.56,1
+2025-07-04,Stainless Steel Water Bottle,Home Goods,North,6,210,113.78,96.22,5
+2025-07-04,Mechanical Gaming Keyboard,Electronics,West,14,1680,806.33,873.67,10
+2025-07-05,Ergonomic Office Chair,Home Goods,East,12,4200,2184.94,2015.06,13
+2025-07-05,Mechanical Gaming Keyboard,Electronics,West,10,1200,584.05,615.95,7
+2025-07-05,Organic Cotton Hoodie,Apparel,West,12,1020,386.8,633.2,11
+2025-07-06,Pro Laptop 15,Electronics,Central,13,15600,11062.15,4537.85,11
+2025-07-06,Standing Desk Converter,Home Goods,West,3,870,490.12,379.88,2
+2025-07-06,Classic Denim Jacket,Apparel,North,3,285,133.67,151.33,3
+2025-07-06,Pro Laptop 15,Electronics,South,1,1200,875.54,324.46,1
+2025-07-07,Mechanical Gaming Keyboard,Electronics,East,14,1680,795.89,884.11,12
+2025-07-07,Smart Earbuds Pro,Electronics,North,4,600,281.76,318.24,3
+2025-07-07,Ergonomic Office Chair,Home Goods,West,10,3500,1829.81,1670.19,8
+2025-07-08,Smart Earbuds Pro,Electronics,East,1,150,87.4,62.6,1
+2025-07-08,Classic Denim Jacket,Apparel,South,14,1330,574.96,755.04,11
+2025-07-08,Organic Cotton Hoodie,Apparel,East,11,935,353.43,581.57,7
+2025-07-08,Pro Laptop 15,Electronics,West,15,18000,12760.95,5239.05,11
+2025-07-09,Organic Cotton Hoodie,Apparel,East,10,850,341.23,508.77,8
+2025-07-09,Mechanical Gaming Keyboard,Electronics,West,15,1800,846.94,953.06,13
+2025-07-10,Organic Cotton Hoodie,Apparel,West,5,425,185.47,239.53,5
+2025-07-10,Running Shoes Ultra,Apparel,Central,2,280,125.33,154.67,2
+2025-07-10,Stainless Steel Water Bottle,Home Goods,Central,11,385,163.72,221.28,9
+2025-07-10,Smart Earbuds Pro,Electronics,West,2,300,150.13,149.87,1
+2025-07-11,Mechanical Gaming Keyboard,Electronics,East,11,1320,642.0,678.0,12
+2025-07-11,Mechanical Gaming Keyboard,Electronics,South,3,360,193.28,166.72,2
+2025-07-11,Pro Laptop 15,Electronics,Central,7,8400,5984.72,2415.28,7
+2025-07-11,Pro Laptop 15,Electronics,West,5,6000,4266.67,1733.33,4
+2025-07-12,Pro Laptop 15,Electronics,Central,12,14400,10249.76,4150.24,13
+2025-07-12,Stainless Steel Water Bottle,Home Goods,South,11,385,161.06,223.94,12
+2025-07-12,Stainless Steel Water Bottle,Home Goods,Central,5,175,103.04,71.96,5
+2025-07-12,Standing Desk Converter,Home Goods,South,5,1450,759.39,690.61,3
+2025-07-12,Mechanical Gaming Keyboard,Electronics,Central,13,1560,761.07,798.93,15
+2025-07-13,Smart Earbuds Pro,Electronics,South,6,900,405.05,494.95,6
+2025-07-13,Running Shoes Ultra,Apparel,East,6,840,376.73,463.27,5
+2025-07-13,Smart Earbuds Pro,Electronics,West,1,150,108.99,41.01,1
+2025-07-13,Classic Denim Jacket,Apparel,North,8,760,365.02,394.98,7
+2025-07-14,Standing Desk Converter,Home Goods,East,7,2030,1057.43,972.57,7
+2025-07-14,Ergonomic Office Chair,Home Goods,South,6,2100,1103.41,996.59,5
+2025-07-14,Noise Canceling Headphones,Electronics,South,6,1680,883.81,796.19,4
+2025-07-14,Smart Earbuds Pro,Electronics,West,6,900,423.4,476.6,4
+2025-07-14,Pro Laptop 15,Electronics,North,8,9600,6817.31,2782.69,8
+2025-07-15,Classic Denim Jacket,Apparel,South,8,760,360.33,399.67,8
+2025-07-15,Ergonomic Office Chair,Home Goods,Central,7,2450,1293.51,1156.49,6
+2025-07-15,Noise Canceling Headphones,Electronics,West,1,280,146.7,133.3,1
+2025-07-16,Pro Laptop 15,Electronics,East,13,15600,11092.5,4507.5,10
+2025-07-16,Pro Laptop 15,Electronics,South,4,4800,3436.21,1363.79,3
+2025-07-16,Ergonomic Office Chair,Home Goods,North,7,2450,1287.65,1162.35,5
+2025-07-16,Smart Earbuds Pro,Electronics,North,5,750,372.68,377.32,4
+2025-07-17,Classic Denim Jacket,Apparel,Central,6,570,264.51,305.49,6
+2025-07-17,Ergonomic Office Chair,Home Goods,East,15,5250,2727.06,2522.94,16
+2025-07-17,Ergonomic Office Chair,Home Goods,West,1,350,195.28,154.72,1
+2025-07-17,Ergonomic Office Chair,Home Goods,South,12,4200,2165.99,2034.01,11
+2025-07-17,Smart Earbuds Pro,Electronics,East,12,1800,814.27,985.73,8
+2025-07-17,Mechanical Gaming Keyboard,Electronics,Central,10,1200,557.19,642.81,11
+2025-07-18,Pro Laptop 15,Electronics,North,12,14400,10210.21,4189.79,11
+2025-07-18,Smart Earbuds Pro,Electronics,Central,5,750,351.35,398.65,3
+2025-07-19,Mechanical Gaming Keyboard,Electronics,West,11,1320,614.54,705.46,10
+2025-07-19,Classic Denim Jacket,Apparel,Central,12,1140,491.17,648.83,13
+2025-07-20,Standing Desk Converter,Home Goods,Central,2,580,317.72,262.28,2
+2025-07-20,Noise Canceling Headphones,Electronics,South,10,2800,1413.99,1386.01,8
+2025-07-21,Organic Cotton Hoodie,Apparel,East,12,1020,383.44,636.56,9
+2025-07-21,Standing Desk Converter,Home Goods,West,15,4350,2264.35,2085.65,17
+2025-07-21,Stainless Steel Water Bottle,Home Goods,South,1,35,17.57,17.43,1
+2025-07-21,Smart Earbuds Pro,Electronics,Central,11,1650,742.23,907.77,12
+2025-07-21,Standing Desk Converter,Home Goods,North,12,3480,1837.56,1642.44,13
+2025-07-21,Organic Cotton Hoodie,Apparel,West,5,425,166.89,258.11,3
+2025-07-22,Pro Laptop 15,Electronics,East,6,7200,5141.07,2058.93,5
+2025-07-22,Smart Earbuds Pro,Electronics,North,14,2100,949.12,1150.88,10
+2025-07-22,Ergonomic Office Chair,Home Goods,South,6,2100,1101.09,998.91,5
+2025-07-23,Mechanical Gaming Keyboard,Electronics,North,6,720,371.67,348.33,4
+2025-07-23,Running Shoes Ultra,Apparel,West,8,1120,497.23,622.77,7
+2025-07-23,Noise Canceling Headphones,Electronics,West,11,3080,1584.88,1495.12,8
+2025-07-23,Ergonomic Office Chair,Home Goods,North,14,4900,2532.17,2367.83,12
+2025-07-23,Classic Denim Jacket,Apparel,West,13,1235,550.6,684.4,11
+2025-07-23,Classic Denim Jacket,Apparel,West,13,1235,541.14,693.86,9
+2025-07-24,Noise Canceling Headphones,Electronics,West,2,560,324.94,235.06,1
+2025-07-24,Smart Earbuds Pro,Electronics,East,11,1650,734.14,915.86,11
+2025-07-24,Standing Desk Converter,Home Goods,Central,12,3480,1830.43,1649.57,14
+2025-07-25,Standing Desk Converter,Home Goods,Central,12,3480,1836.53,1643.47,8
+2025-07-25,Organic Cotton Hoodie,Apparel,West,6,510,214.87,295.13,6
+2025-07-25,Ergonomic Office Chair,Home Goods,Central,15,5250,2749.45,2500.55,10
+2025-07-25,Ergonomic Office Chair,Home Goods,Central,14,4900,2546.12,2353.88,13
+2025-07-26,Smart Earbuds Pro,Electronics,West,6,900,405.84,494.16,7
+2025-07-26,Pro Laptop 15,Electronics,Central,4,4800,3429.77,1370.23,3
+2025-07-26,Organic Cotton Hoodie,Apparel,North,8,680,264.99,415.01,7
+2025-07-27,Noise Canceling Headphones,Electronics,West,6,1680,850.34,829.66,5
+2025-07-27,Pro Laptop 15,Electronics,North,7,8400,5973.56,2426.44,6
+2025-07-28,Smart Earbuds Pro,Electronics,Central,10,1500,683.69,816.31,11
+2025-07-28,Standing Desk Converter,Home Goods,South,11,3190,1685.22,1504.78,12
+2025-07-29,Pro Laptop 15,Electronics,South,14,16800,11925.45,4874.55,13
+2025-07-29,Classic Denim Jacket,Apparel,Central,8,760,357.25,402.75,7
+2025-07-29,Noise Canceling Headphones,Electronics,North,2,560,319.17,240.83,1
+2025-07-29,Stainless Steel Water Bottle,Home Goods,East,14,490,201.51,288.49,15
+2025-07-30,Standing Desk Converter,Home Goods,East,12,3480,1809.78,1670.22,13
+2025-07-30,Noise Canceling Headphones,Electronics,South,14,3920,1997.26,1922.74,14
+2025-07-30,Smart Earbuds Pro,Electronics,East,10,1500,663.82,836.18,7
+2025-07-30,Running Shoes Ultra,Apparel,South,8,1120,522.1,597.9,6
+2025-07-30,Stainless Steel Water Bottle,Home Goods,North,13,455,179.65,275.35,15
+2025-07-30,Classic Denim Jacket,Apparel,North,13,1235,565.13,669.87,12
+2025-07-31,Standing Desk Converter,Home Goods,South,8,2320,1205.2,1114.8,8
+2025-07-31,Standing Desk Converter,Home Goods,West,14,4060,2131.33,1928.67,16
+2025-07-31,Ergonomic Office Chair,Home Goods,Central,3,1050,577.87,472.13,2
+2025-07-31,Running Shoes Ultra,Apparel,Central,10,1400,644.72,755.28,9
+2025-07-31,Running Shoes Ultra,Apparel,West,10,1400,646.22,753.78,10
+2025-07-31,Mechanical Gaming Keyboard,Electronics,West,6,720,378.67,341.33,5
+2025-08-01,Ergonomic Office Chair,Home Goods,West,10,3500,1836.5,1663.5,10
+2025-08-01,Mechanical Gaming Keyboard,Electronics,Central,14,1680,789.13,890.87,14
+2025-08-01,Standing Desk Converter,Home Goods,South,4,1160,614.44,545.56,4
+2025-08-02,Ergonomic Office Chair,Home Goods,South,9,3150,1649.41,1500.59,9
+2025-08-02,Smart Earbuds Pro,Electronics,East,9,1350,611.62,738.38,8
+2025-08-02,Running Shoes Ultra,Apparel,Central,5,700,344.49,355.51,4
+2025-08-02,Pro Laptop 15,Electronics,Central,2,2400,1706.14,693.86,1
+2025-08-03,Organic Cotton Hoodie,Apparel,East,13,1105,430.35,674.65,15
+2025-08-03,Mechanical Gaming Keyboard,Electronics,South,14,1680,777.79,902.21,15
+2025-08-04,Standing Desk Converter,Home Goods,North,6,1740,941.63,798.37,4
+2025-08-04,Standing Desk Converter,Home Goods,South,12,3480,1834.12,1645.88,10
+2025-08-04,Standing Desk Converter,Home Goods,East,12,3480,1834.9,1645.1,13
+2025-08-05,Running Shoes Ultra,Apparel,East,9,1260,547.42,712.58,9
+2025-08-05,Organic Cotton Hoodie,Apparel,Central,14,1190,460.14,729.86,15
+2025-08-05,Organic Cotton Hoodie,Apparel,East,13,1105,421.48,683.52,13
+2025-08-05,Organic Cotton Hoodie,Apparel,South,5,425,175.2,249.8,5
+2025-08-05,Smart Earbuds Pro,Electronics,South,3,450,233.08,216.92,2
+2025-08-06,Running Shoes Ultra,Apparel,East,9,1260,556.89,703.11,7
+2025-08-06,Mechanical Gaming Keyboard,Electronics,North,6,720,355.98,364.02,7
+2025-08-07,Ergonomic Office Chair,Home Goods,East,10,3500,1807.29,1692.71,11
+2025-08-07,Classic Denim Jacket,Apparel,East,8,760,360.55,399.45,7
+2025-08-08,Stainless Steel Water Bottle,Home Goods,Central,4,140,96.06,43.94,3
+2025-08-08,Standing Desk Converter,Home Goods,South,7,2030,1079.44,950.56,6
+2025-08-09,Organic Cotton Hoodie,Apparel,South,33,2805,1009.9,1795.1,27
+2025-08-09,Classic Denim Jacket,Apparel,Central,32,3040,1322.07,1717.93,38
+2025-08-09,Pro Laptop 15,Electronics,North,33,39600,28075.06,11524.94,38
+2025-08-09,Classic Denim Jacket,Apparel,Central,8,760,355.71,404.29,6
+2025-08-10,Running Shoes Ultra,Apparel,East,36,5040,2177.73,2862.27,41
+2025-08-10,Stainless Steel Water Bottle,Home Goods,Central,52,1820,649.05,1170.95,37
+2025-08-11,Stainless Steel Water Bottle,Home Goods,Central,4,140,60.53,79.47,4
+2025-08-11,Standing Desk Converter,Home Goods,Central,4,1160,607.95,552.05,4
+2025-08-11,Organic Cotton Hoodie,Apparel,West,28,2380,854.25,1525.75,31
+2025-08-12,Smart Earbuds Pro,Electronics,South,3,450,232.26,217.74,2
+2025-08-12,Smart Earbuds Pro,Electronics,North,9,1350,615.11,734.89,8
+2025-08-12,Organic Cotton Hoodie,Apparel,East,21,1785,655.3,1129.7,18
+2025-08-12,Stainless Steel Water Bottle,Home Goods,North,28,980,346.32,633.68,19
+2025-08-12,Classic Denim Jacket,Apparel,North,52,4940,2111.35,2828.65,54
+2025-08-13,Stainless Steel Water Bottle,Home Goods,Central,6,210,112.41,97.59,5
+2025-08-13,Smart Earbuds Pro,Electronics,East,39,5850,2557.16,3292.84,43
+2025-08-14,Noise Canceling Headphones,Electronics,South,18,5040,2531.14,2508.86,16
+2025-08-14,Standing Desk Converter,Home Goods,East,22,6380,3318.41,3061.59,25
+2025-08-15,Pro Laptop 15,Electronics,Central,14,16800,11929.98,4870.02,10
+2025-08-15,Pro Laptop 15,Electronics,Central,10,12000,8522.73,3477.27,9
+2025-08-15,Smart Earbuds Pro,Electronics,East,4,600,298.67,301.33,4
+2025-08-15,Stainless Steel Water Bottle,Home Goods,South,7,245,129.75,115.25,7
+2025-08-16,Ergonomic Office Chair,Home Goods,South,4,1400,752.76,647.24,3
+2025-08-16,Smart Earbuds Pro,Electronics,South,11,1650,755.98,894.02,12
+2025-08-16,Standing Desk Converter,Home Goods,West,11,3190,1679.73,1510.27,9
+2025-08-17,Mechanical Gaming Keyboard,Electronics,North,4,480,257.65,222.35,3
+2025-08-17,Stainless Steel Water Bottle,Home Goods,East,3,105,71.21,33.79,2
+2025-08-18,Classic Denim Jacket,Apparel,North,15,1425,613.71,811.29,14
+2025-08-18,Stainless Steel Water Bottle,Home Goods,Central,11,385,150.76,234.24,10
+2025-08-18,Classic Denim Jacket,Apparel,Central,6,570,281.35,288.65,7
+2025-08-18,Ergonomic Office Chair,Home Goods,North,6,2100,1096.08,1003.92,4
+2025-08-19,Mechanical Gaming Keyboard,Electronics,East,3,360,200.58,159.42,2
+2025-08-19,Noise Canceling Headphones,Electronics,West,8,2240,1141.14,1098.86,6
+2025-08-19,Standing Desk Converter,Home Goods,North,3,870,484.05,385.95,2
+2025-08-19,Mechanical Gaming Keyboard,Electronics,South,15,1800,854.24,945.76,12
+2025-08-19,Smart Earbuds Pro,Electronics,North,15,2250,980.84,1269.16,14
+2025-08-20,Classic Denim Jacket,Apparel,Central,7,665,319.61,345.39,5
+2025-08-20,Pro Laptop 15,Electronics,Central,5,6000,4279.46,1720.54,5
+2025-08-21,Ergonomic Office Chair,Home Goods,East,7,2450,1275.05,1174.95,7
+2025-08-21,Mechanical Gaming Keyboard,Electronics,South,8,960,467.55,492.45,5
+2025-08-21,Stainless Steel Water Bottle,Home Goods,Central,1,35,46.82,-11.82,1
+2025-08-21,Classic Denim Jacket,Apparel,South,13,1235,548.14,686.86,12
+2025-08-21,Ergonomic Office Chair,Home Goods,Central,10,3500,1834.67,1665.33,11
+2025-08-22,Stainless Steel Water Bottle,Home Goods,North,4,140,87.27,52.73,3
+2025-08-22,Mechanical Gaming Keyboard,Electronics,East,4,480,226.93,253.07,3
+2025-08-22,Stainless Steel Water Bottle,Home Goods,West,8,280,142.31,137.69,9
+2025-08-22,Pro Laptop 15,Electronics,East,2,2400,1736.67,663.33,1
+2025-08-22,Mechanical Gaming Keyboard,Electronics,East,10,1200,579.5,620.5,7
+2025-08-23,Stainless Steel Water Bottle,Home Goods,Central,11,385,177.42,207.58,8
+2025-08-23,Mechanical Gaming Keyboard,Electronics,West,15,1800,840.03,959.97,13
+2025-08-23,Stainless Steel Water Bottle,Home Goods,West,13,455,182.69,272.31,13
+2025-08-23,Standing Desk Converter,Home Goods,South,8,2320,1212.45,1107.55,5
+2025-08-23,Mechanical Gaming Keyboard,Electronics,South,3,360,178.41,181.59,2
+2025-08-24,Organic Cotton Hoodie,Apparel,West,13,1105,409.86,695.14,9
+2025-08-24,Noise Canceling Headphones,Electronics,West,4,1120,591.59,528.41,4
+2025-08-25,Pro Laptop 15,Electronics,South,1,1200,860.75,339.25,1
+2025-08-25,Ergonomic Office Chair,Home Goods,Central,1,350,225.09,124.91,1
+2025-08-25,Ergonomic Office Chair,Home Goods,East,15,5250,2713.1,2536.9,17
+2025-08-25,Classic Denim Jacket,Apparel,Central,11,1045,445.84,599.16,11
+2025-08-25,Mechanical Gaming Keyboard,Electronics,North,4,480,245.21,234.79,4
+2025-08-26,Ergonomic Office Chair,Home Goods,South,14,4900,2543.48,2356.52,10
+2025-08-26,Classic Denim Jacket,Apparel,South,10,950,434.68,515.32,8
+2025-08-26,Stainless Steel Water Bottle,Home Goods,West,10,350,151.58,198.42,8
+2025-08-26,Running Shoes Ultra,Apparel,South,2,280,125.75,154.25,1
+2025-08-26,Standing Desk Converter,Home Goods,West,14,4060,2111.73,1948.27,10
+2025-08-27,Classic Denim Jacket,Apparel,Central,1,95,84.5,10.5,1
+2025-08-27,Smart Earbuds Pro,Electronics,North,8,1200,554.67,645.33,9
+2025-08-27,Standing Desk Converter,Home Goods,North,15,4350,2297.2,2052.8,15
+2025-08-27,Running Shoes Ultra,Apparel,Central,7,980,441.67,538.33,5
+2025-08-27,Standing Desk Converter,Home Goods,West,4,1160,647.23,512.77,3
+2025-08-28,Stainless Steel Water Bottle,Home Goods,Central,13,455,194.36,260.64,14
+2025-08-28,Classic Denim Jacket,Apparel,North,7,665,291.02,373.98,6
+2025-08-28,Organic Cotton Hoodie,Apparel,North,5,425,181.92,243.08,4
+2025-08-28,Mechanical Gaming Keyboard,Electronics,South,1,120,91.91,28.09,1
+2025-08-28,Classic Denim Jacket,Apparel,Central,2,190,108.39,81.61,1
+2025-08-29,Stainless Steel Water Bottle,Home Goods,West,6,210,81.8,128.2,5
+2025-08-29,Classic Denim Jacket,Apparel,East,5,475,243.47,231.53,4
+2025-08-29,Stainless Steel Water Bottle,Home Goods,Central,5,175,109.63,65.37,4
+2025-08-30,Running Shoes Ultra,Apparel,Central,13,1820,810.09,1009.91,10
+2025-08-30,Standing Desk Converter,Home Goods,Central,8,2320,1216.42,1103.58,6
+2025-08-30,Stainless Steel Water Bottle,Home Goods,West,12,420,155.21,264.79,13
+2025-08-31,Organic Cotton Hoodie,Apparel,West,13,1105,426.47,678.53,10
+2025-08-31,Organic Cotton Hoodie,Apparel,Central,7,595,250.37,344.63,7
+2025-09-01,Pro Laptop 15,Electronics,South,7,8400,5998.41,2401.59,4
+2025-09-01,Smart Earbuds Pro,Electronics,South,8,1200,566.66,633.34,7
+2025-09-01,Smart Earbuds Pro,Electronics,East,4,600,281.69,318.31,4
+2025-09-01,Running Shoes Ultra,Apparel,West,10,1400,634.53,765.47,8
+2025-09-01,Classic Denim Jacket,Apparel,North,13,1235,561.91,673.09,13
+2025-09-01,Noise Canceling Headphones,Electronics,North,4,1120,603.28,516.72,4
+2025-09-02,Mechanical Gaming Keyboard,Electronics,South,1,120,95.28,24.72,1
+2025-09-02,Organic Cotton Hoodie,Apparel,Central,3,255,125.33,129.67,2
+2025-09-02,Pro Laptop 15,Electronics,South,2,2400,1749.86,650.14,2
+2025-09-02,Stainless Steel Water Bottle,Home Goods,West,7,245,115.37,129.63,6
+2025-09-02,Smart Earbuds Pro,Electronics,North,9,1350,602.8,747.2,10
+2025-09-02,Classic Denim Jacket,Apparel,East,6,570,288.35,281.65,5
+2025-09-03,Organic Cotton Hoodie,Apparel,West,15,1275,473.18,801.82,10
+2025-09-03,Ergonomic Office Chair,Home Goods,West,9,3150,1629.79,1520.21,6
+2025-09-03,Mechanical Gaming Keyboard,Electronics,East,2,240,151.13,88.87,2
+2025-09-03,Standing Desk Converter,Home Goods,Central,5,1450,786.24,663.76,5
+2025-09-03,Classic Denim Jacket,Apparel,West,13,1235,535.95,699.05,11
+2025-09-03,Noise Canceling Headphones,Electronics,West,15,4200,2131.41,2068.59,10
+2025-09-04,Mechanical Gaming Keyboard,Electronics,North,7,840,418.51,421.49,8
+2025-09-04,Organic Cotton Hoodie,Apparel,East,7,595,258.0,337.0,6
+2025-09-05,Mechanical Gaming Keyboard,Electronics,South,5,600,284.19,315.81,5
+2025-09-05,Stainless Steel Water Bottle,Home Goods,North,9,315,154.91,160.09,8
+2025-09-06,Organic Cotton Hoodie,Apparel,Central,5,425,163.23,261.77,5
+2025-09-06,Organic Cotton Hoodie,Apparel,West,12,1020,373.98,646.02,12
+2025-09-06,Mechanical Gaming Keyboard,Electronics,South,4,480,234.12,245.88,3
+2025-09-06,Classic Denim Jacket,Apparel,East,3,285,160.05,124.95,2
+2025-09-07,Noise Canceling Headphones,Electronics,Central,1,280,179.39,100.61,1
+2025-09-07,Pro Laptop 15,Electronics,West,6,7200,5132.93,2067.07,5
+2025-09-08,Mechanical Gaming Keyboard,Electronics,West,3,360,214.3,145.7,3
+2025-09-08,Mechanical Gaming Keyboard,Electronics,West,4,480,258.76,221.24,3
+2025-09-08,Standing Desk Converter,Home Goods,West,8,2320,1247.28,1072.72,5
+2025-09-08,Stainless Steel Water Bottle,Home Goods,West,14,490,203.89,286.11,11
+2025-09-08,Smart Earbuds Pro,Electronics,Central,8,1200,539.2,660.8,5
+2025-09-08,Organic Cotton Hoodie,Apparel,West,10,850,309.53,540.47,8
+2025-09-09,Ergonomic Office Chair,Home Goods,Central,5,1750,915.67,834.33,4
+2025-09-09,Classic Denim Jacket,Apparel,East,6,570,253.28,316.72,5
+2025-09-09,Running Shoes Ultra,Apparel,East,6,840,403.44,436.56,5
+2025-09-09,Ergonomic Office Chair,Home Goods,Central,3,1050,589.07,460.93,3
+2025-09-10,Mechanical Gaming Keyboard,Electronics,South,9,1080,519.45,560.55,8
+2025-09-10,Ergonomic Office Chair,Home Goods,South,8,2800,1481.26,1318.74,6
+2025-09-11,Ergonomic Office Chair,Home Goods,Central,9,3150,1657.43,1492.57,9
+2025-09-11,Mechanical Gaming Keyboard,Electronics,East,9,1080,538.63,541.37,6
+2025-09-11,Smart Earbuds Pro,Electronics,South,1,150,79.7,70.3,1
+2025-09-11,Smart Earbuds Pro,Electronics,West,12,1800,800.06,999.94,10
+2025-09-11,Standing Desk Converter,Home Goods,Central,15,4350,2291.45,2058.55,13
+2025-09-12,Smart Earbuds Pro,Electronics,East,14,2100,945.58,1154.42,14
+2025-09-12,Classic Denim Jacket,Apparel,Central,11,1045,474.21,570.79,8
+2025-09-12,Mechanical Gaming Keyboard,Electronics,East,6,720,365.29,354.71,5
+2025-09-12,Noise Canceling Headphones,Electronics,North,7,1960,1012.61,947.39,6
+2025-09-12,Ergonomic Office Chair,Home Goods,South,11,3850,2021.35,1828.65,9
+2025-09-13,Classic Denim Jacket,Apparel,West,14,1330,605.82,724.18,10
+2025-09-13,Stainless Steel Water Bottle,Home Goods,South,6,210,91.26,118.74,5
+2025-09-13,Mechanical Gaming Keyboard,Electronics,Central,11,1320,627.8,692.2,12
+2025-09-13,Stainless Steel Water Bottle,Home Goods,Central,9,315,156.45,158.55,8
+2025-09-13,Ergonomic Office Chair,Home Goods,North,3,1050,577.75,472.25,3
+2025-09-13,Smart Earbuds Pro,Electronics,South,3,450,217.87,232.13,2
+2025-09-14,Standing Desk Converter,Home Goods,North,1,290,189.69,100.31,1
+2025-09-14,Smart Earbuds Pro,Electronics,North,5,750,357.81,392.19,3
+2025-09-14,Running Shoes Ultra,Apparel,East,4,560,256.13,303.87,3
+2025-09-14,Ergonomic Office Chair,Home Goods,South,9,3150,1662.73,1487.27,6
+2025-09-14,Stainless Steel Water Bottle,Home Goods,East,14,490,194.43,295.57,16
+2025-09-15,Mechanical Gaming Keyboard,Electronics,Central,8,960,451.08,508.92,9
+2025-09-15,Standing Desk Converter,Home Goods,South,10,2900,1531.89,1368.11,10
+2025-09-15,Classic Denim Jacket,Apparel,West,9,855,393.79,461.21,8
+2025-09-15,Stainless Steel Water Bottle,Home Goods,West,9,315,123.22,191.78,6
+2025-09-15,Mechanical Gaming Keyboard,Electronics,East,7,840,401.69,438.31,5
+2025-09-15,Pro Laptop 15,Electronics,Central,14,16800,11939.12,4860.88,10
+2025-09-16,Noise Canceling Headphones,Electronics,Central,1,280,175.95,104.05,1
+2025-09-16,Noise Canceling Headphones,Electronics,East,1,280,179.46,100.54,1
+2025-09-16,Classic Denim Jacket,Apparel,South,13,1235,525.32,709.68,11
+2025-09-16,Running Shoes Ultra,Apparel,Central,7,980,442.76,537.24,5
+2025-09-17,Running Shoes Ultra,Apparel,South,5,700,308.56,391.44,5
+2025-09-17,Standing Desk Converter,Home Goods,Central,13,3770,1986.23,1783.77,10
+2025-09-17,Standing Desk Converter,Home Goods,East,7,2030,1063.46,966.54,5
+2025-09-17,Ergonomic Office Chair,Home Goods,East,2,700,393.66,306.34,2
+2025-09-17,Mechanical Gaming Keyboard,Electronics,Central,8,960,453.45,506.55,5
+2025-09-18,Standing Desk Converter,Home Goods,North,3,870,498.75,371.25,2
+2025-09-18,Ergonomic Office Chair,Home Goods,West,12,4200,2165.37,2034.63,8
+2025-09-19,Noise Canceling Headphones,Electronics,South,6,1680,863.91,816.09,6
+2025-09-19,Noise Canceling Headphones,Electronics,East,8,2240,1156.36,1083.64,5
+2025-09-20,Ergonomic Office Chair,Home Goods,North,5,1750,939.9,810.1,3
+2025-09-20,Noise Canceling Headphones,Electronics,South,4,1120,605.31,514.69,3
+2025-09-21,Pro Laptop 15,Electronics,North,13,15600,11087.16,4512.84,11
+2025-09-21,Noise Canceling Headphones,Electronics,South,12,3360,1729.75,1630.25,9
+2025-09-21,Smart Earbuds Pro,Electronics,Central,11,1650,764.2,885.8,10
+2025-09-21,Mechanical Gaming Keyboard,Electronics,East,3,360,198.31,161.69,2
+2025-09-21,Standing Desk Converter,Home Goods,Central,2,580,316.4,263.6,2
+2025-09-22,Stainless Steel Water Bottle,Home Goods,North,14,490,203.0,287.0,16
+2025-09-22,Organic Cotton Hoodie,Apparel,West,6,510,185.68,324.32,6
+2025-09-22,Classic Denim Jacket,Apparel,North,7,665,320.51,344.49,4
+2025-09-23,Classic Denim Jacket,Apparel,West,12,1140,511.83,628.17,10
+2025-09-23,Smart Earbuds Pro,Electronics,South,3,450,222.5,227.5,3
+2025-09-24,Pro Laptop 15,Electronics,North,6,7200,5134.01,2065.99,6
+2025-09-24,Smart Earbuds Pro,Electronics,South,8,1200,535.47,664.53,9
+2025-09-24,Stainless Steel Water Bottle,Home Goods,West,12,420,157.68,262.32,12
+2025-09-24,Stainless Steel Water Bottle,Home Goods,South,5,175,105.44,69.56,4
+2025-09-25,Standing Desk Converter,Home Goods,East,9,2610,1386.37,1223.63,7
+2025-09-25,Ergonomic Office Chair,Home Goods,Central,6,2100,1099.57,1000.43,5
+2025-09-25,Classic Denim Jacket,Apparel,Central,3,285,128.1,156.9,2
+2025-09-25,Mechanical Gaming Keyboard,Electronics,East,9,1080,516.52,563.48,6
+2025-09-25,Standing Desk Converter,Home Goods,West,12,3480,1813.35,1666.65,8
+2025-09-26,Classic Denim Jacket,Apparel,South,6,570,277.45,292.55,6
+2025-09-26,Standing Desk Converter,Home Goods,West,4,1160,628.58,531.42,3
+2025-09-26,Standing Desk Converter,Home Goods,South,10,2900,1517.74,1382.26,9
+2025-09-26,Stainless Steel Water Bottle,Home Goods,North,2,70,52.54,17.46,1
+2025-09-27,Ergonomic Office Chair,Home Goods,North,4,1400,729.82,670.18,3
+2025-09-27,Pro Laptop 15,Electronics,Central,11,13200,9392.63,3807.37,11
+2025-09-27,Standing Desk Converter,Home Goods,Central,12,3480,1831.56,1648.44,8
+2025-09-28,Classic Denim Jacket,Apparel,North,1,95,86.86,8.14,1
+2025-09-28,Noise Canceling Headphones,Electronics,North,8,2240,1161.05,1078.95,5
+2025-09-28,Standing Desk Converter,Home Goods,West,14,4060,2121.61,1938.39,14
+2025-09-29,Mechanical Gaming Keyboard,Electronics,Central,1,120,93.04,26.96,1
+2025-09-29,Smart Earbuds Pro,Electronics,South,9,1350,594.37,755.63,9
+2025-09-29,Standing Desk Converter,Home Goods,West,4,1160,613.69,546.31,4
+2025-09-29,Classic Denim Jacket,Apparel,South,9,855,398.71,456.29,8
+2025-09-29,Smart Earbuds Pro,Electronics,Central,6,900,425.35,474.65,6
+2025-09-29,Running Shoes Ultra,Apparel,North,3,420,220.66,199.34,2
+2025-09-30,Stainless Steel Water Bottle,Home Goods,South,9,315,157.93,157.07,8
+2025-09-30,Stainless Steel Water Bottle,Home Goods,East,9,315,157.62,157.38,7
+2025-09-30,Stainless Steel Water Bottle,Home Goods,West,13,455,189.5,265.5,14
+2025-09-30,Stainless Steel Water Bottle,Home Goods,Central,4,140,78.34,61.66,3
+2025-09-30,Standing Desk Converter,Home Goods,East,6,1740,948.27,791.73,5
+2025-09-30,Running Shoes Ultra,Apparel,North,12,1680,726.56,953.44,10
+2025-10-01,Standing Desk Converter,Home Goods,South,15,4350,2268.58,2081.42,12
+2025-10-01,Organic Cotton Hoodie,Apparel,South,14,1190,439.17,750.83,15
+2025-10-02,Standing Desk Converter,Home Goods,Central,9,2610,1380.68,1229.32,8
+2025-10-02,Smart Earbuds Pro,Electronics,North,8,1200,541.0,659.0,6
+2025-10-02,Stainless Steel Water Bottle,Home Goods,Central,4,140,63.48,76.52,4
+2025-10-02,Smart Earbuds Pro,Electronics,Central,7,1050,485.61,564.39,5
+2025-10-03,Stainless Steel Water Bottle,Home Goods,West,3,105,62.97,42.03,3
+2025-10-03,Classic Denim Jacket,Apparel,North,10,950,433.9,516.1,7
+2025-10-04,Running Shoes Ultra,Apparel,North,13,1820,787.52,1032.48,14
+2025-10-04,Stainless Steel Water Bottle,Home Goods,West,7,245,130.86,114.14,5
+2025-10-04,Organic Cotton Hoodie,Apparel,Central,15,1275,455.51,819.49,16
+2025-10-04,Running Shoes Ultra,Apparel,North,5,700,328.6,371.4,4
+2025-10-04,Classic Denim Jacket,Apparel,South,6,570,267.61,302.39,4
+2025-10-04,Pro Laptop 15,Electronics,West,8,9600,6838.88,2761.12,7
+2025-10-05,Organic Cotton Hoodie,Apparel,West,5,425,190.39,234.61,3
+2025-10-05,Stainless Steel Water Bottle,Home Goods,North,8,280,126.71,153.29,5
+2025-10-06,Mechanical Gaming Keyboard,Electronics,North,7,840,412.58,427.42,7
+2025-10-06,Ergonomic Office Chair,Home Goods,South,8,2800,1470.17,1329.83,7
+2025-10-06,Classic Denim Jacket,Apparel,South,9,855,392.72,462.28,9
+2025-10-06,Organic Cotton Hoodie,Apparel,South,2,170,76.98,93.02,1
+2025-10-06,Classic Denim Jacket,Apparel,North,2,190,115.23,74.77,1
+2025-10-07,Organic Cotton Hoodie,Apparel,East,6,510,211.72,298.28,4
+2025-10-07,Mechanical Gaming Keyboard,Electronics,South,6,720,362.73,357.27,7
+2025-10-07,Noise Canceling Headphones,Electronics,Central,3,840,444.82,395.18,3
+2025-10-07,Organic Cotton Hoodie,Apparel,South,11,935,351.82,583.18,11
+2025-10-08,Smart Earbuds Pro,Electronics,North,4,600,307.7,292.3,4
+2025-10-08,Mechanical Gaming Keyboard,Electronics,North,6,720,366.22,353.78,4
+2025-10-09,Noise Canceling Headphones,Electronics,North,6,1680,854.41,825.59,5
+2025-10-09,Organic Cotton Hoodie,Apparel,Central,9,765,308.77,456.23,8
+2025-10-09,Classic Denim Jacket,Apparel,South,12,1140,516.44,623.56,8
+2025-10-09,Classic Denim Jacket,Apparel,Central,1,95,56.5,38.5,1
+2025-10-09,Organic Cotton Hoodie,Apparel,Central,5,425,157.39,267.61,5
+2025-10-10,Smart Earbuds Pro,Electronics,West,11,1650,732.21,917.79,12
+2025-10-10,Stainless Steel Water Bottle,Home Goods,North,1,35,30.16,4.84,1
+2025-10-11,Organic Cotton Hoodie,Apparel,West,9,765,318.95,446.05,6
+2025-10-11,Stainless Steel Water Bottle,Home Goods,West,14,490,199.87,290.13,10
+2025-10-11,Organic Cotton Hoodie,Apparel,Central,8,680,270.23,409.77,8
+2025-10-11,Pro Laptop 15,Electronics,South,15,18000,12778.82,5221.18,13
+2025-10-11,Running Shoes Ultra,Apparel,South,1,140,80.61,59.39,1
+2025-10-12,Organic Cotton Hoodie,Apparel,Central,5,425,191.54,233.46,5
+2025-10-12,Running Shoes Ultra,Apparel,North,9,1260,587.71,672.29,7
+2025-10-12,Stainless Steel Water Bottle,Home Goods,West,11,385,143.18,241.82,11
+2025-10-12,Standing Desk Converter,Home Goods,Central,14,4060,2133.15,1926.85,11
+2025-10-13,Classic Denim Jacket,Apparel,South,7,665,328.67,336.33,8
+2025-10-13,Stainless Steel Water Bottle,Home Goods,West,9,315,118.93,196.07,9
+2025-10-13,Classic Denim Jacket,Apparel,Central,11,1045,481.0,564.0,12
+2025-10-14,Standing Desk Converter,Home Goods,South,7,2030,1099.81,930.19,8
+2025-10-14,Ergonomic Office Chair,Home Goods,Central,15,5250,2712.11,2537.89,11
+2025-10-14,Standing Desk Converter,Home Goods,North,3,870,469.29,400.71,3
+2025-10-14,Pro Laptop 15,Electronics,East,15,18000,12798.78,5201.22,17
+2025-10-15,Noise Canceling Headphones,Electronics,East,3,840,460.06,379.94,2
+2025-10-15,Ergonomic Office Chair,Home Goods,North,13,4550,2389.37,2160.63,13
+2025-10-15,Classic Denim Jacket,Apparel,Central,10,950,415.39,534.61,8
+2025-10-15,Pro Laptop 15,Electronics,East,2,2400,1735.97,664.03,1
+2025-10-16,Classic Denim Jacket,Apparel,West,12,1140,514.23,625.77,9
+2025-10-16,Running Shoes Ultra,Apparel,West,8,1120,491.19,628.81,6
+2025-10-16,Pro Laptop 15,Electronics,West,13,15600,11098.6,4501.4,15
+2025-10-16,Running Shoes Ultra,Apparel,South,12,1680,755.21,924.79,9
+2025-10-16,Organic Cotton Hoodie,Apparel,North,3,255,136.72,118.28,3
+2025-10-16,Classic Denim Jacket,Apparel,West,12,1140,499.62,640.38,11
+2025-10-17,Running Shoes Ultra,Apparel,West,13,1820,786.88,1033.12,13
+2025-10-17,Running Shoes Ultra,Apparel,East,7,980,452.52,527.48,7
+2025-10-17,Classic Denim Jacket,Apparel,Central,9,855,393.86,461.14,9
+2025-10-18,Standing Desk Converter,Home Goods,North,8,2320,1225.56,1094.44,9
+2025-10-18,Organic Cotton Hoodie,Apparel,Central,9,765,292.8,472.2,9
+2025-10-19,Running Shoes Ultra,Apparel,Central,13,1820,813.38,1006.62,9
+2025-10-19,Mechanical Gaming Keyboard,Electronics,West,7,840,429.8,410.2,7
+2025-10-19,Mechanical Gaming Keyboard,Electronics,West,3,360,189.01,170.99,3
+2025-10-19,Pro Laptop 15,Electronics,Central,15,18000,12761.4,5238.6,16
+2025-10-19,Noise Canceling Headphones,Electronics,North,12,3360,1707.53,1652.47,9
+2025-10-19,Classic Denim Jacket,Apparel,Central,3,285,142.69,142.31,2
+2025-10-20,Ergonomic Office Chair,Home Goods,West,10,3500,1845.35,1654.65,11
+2025-10-20,Noise Canceling Headphones,Electronics,North,5,1400,719.58,680.42,5
+2025-10-21,Smart Earbuds Pro,Electronics,North,2,300,166.78,133.22,2
+2025-10-21,Smart Earbuds Pro,Electronics,Central,12,1800,802.28,997.72,13
+2025-10-21,Standing Desk Converter,Home Goods,Central,3,870,472.04,397.96,2
+2025-10-22,Stainless Steel Water Bottle,Home Goods,Central,14,490,202.68,287.32,10
+2025-10-22,Ergonomic Office Chair,Home Goods,South,13,4550,2377.04,2172.96,11
+2025-10-22,Mechanical Gaming Keyboard,Electronics,West,5,600,308.19,291.81,3
+2025-10-23,Organic Cotton Hoodie,Apparel,North,10,850,339.44,510.56,7
+2025-10-23,Noise Canceling Headphones,Electronics,West,9,2520,1301.34,1218.66,9
+2025-10-23,Noise Canceling Headphones,Electronics,South,4,1120,591.5,528.5,3
+2025-10-24,Noise Canceling Headphones,Electronics,North,10,2800,1432.0,1368.0,8
+2025-10-24,Standing Desk Converter,Home Goods,East,10,2900,1533.29,1366.71,11
+2025-10-24,Organic Cotton Hoodie,Apparel,North,3,255,101.67,153.33,3
+2025-10-24,Pro Laptop 15,Electronics,South,14,16800,11906.46,4893.54,13
+2025-10-24,Classic Denim Jacket,Apparel,East,6,570,286.42,283.58,4
+2025-10-25,Ergonomic Office Chair,Home Goods,South,11,3850,1997.8,1852.2,11
+2025-10-25,Classic Denim Jacket,Apparel,Central,13,1235,550.3,684.7,15
+2025-10-25,Classic Denim Jacket,Apparel,East,15,1425,606.61,818.39,16
+2025-10-25,Stainless Steel Water Bottle,Home Goods,East,15,525,202.05,322.95,11
+2025-10-25,Running Shoes Ultra,Apparel,Central,2,280,138.18,141.82,1
+2025-10-26,Stainless Steel Water Bottle,Home Goods,Central,7,245,112.61,132.39,7
+2025-10-26,Classic Denim Jacket,Apparel,North,2,190,110.71,79.29,2
+2025-10-26,Standing Desk Converter,Home Goods,North,8,2320,1237.58,1082.42,8
+2025-10-26,Mechanical Gaming Keyboard,Electronics,West,10,1200,593.15,606.85,8
+2025-10-27,Classic Denim Jacket,Apparel,East,15,1425,610.84,814.16,14
+2025-10-27,Standing Desk Converter,Home Goods,West,8,2320,1241.36,1078.64,9
+2025-10-27,Organic Cotton Hoodie,Apparel,East,4,340,125.07,214.93,2
+2025-10-27,Smart Earbuds Pro,Electronics,South,13,1950,877.69,1072.31,11
+2025-10-27,Pro Laptop 15,Electronics,East,6,7200,5130.22,2069.78,6
+2025-10-27,Pro Laptop 15,Electronics,South,12,14400,10217.67,4182.33,13
+2025-10-28,Mechanical Gaming Keyboard,Electronics,Central,9,1080,514.58,565.42,6
+2025-10-28,Stainless Steel Water Bottle,Home Goods,East,7,245,121.6,123.4,7
+2025-10-28,Pro Laptop 15,Electronics,South,4,4800,3419.87,1380.13,3
+2025-10-28,Noise Canceling Headphones,Electronics,West,13,3640,1826.6,1813.4,9
+2025-10-29,Noise Canceling Headphones,Electronics,Central,15,4200,2120.08,2079.92,16
+2025-10-29,Running Shoes Ultra,Apparel,North,14,1960,868.45,1091.55,13
+2025-10-29,Stainless Steel Water Bottle,Home Goods,Central,9,315,113.84,201.16,8
+2025-10-30,Stainless Steel Water Bottle,Home Goods,North,3,105,53.62,51.38,2
+2025-10-30,Running Shoes Ultra,Apparel,Central,14,1960,852.47,1107.53,14
+2025-10-30,Ergonomic Office Chair,Home Goods,Central,2,700,403.91,296.09,2
+2025-10-30,Stainless Steel Water Bottle,Home Goods,North,5,175,83.62,91.38,4
+2025-10-31,Stainless Steel Water Bottle,Home Goods,West,14,490,215.78,274.22,11
+2025-10-31,Mechanical Gaming Keyboard,Electronics,South,2,240,131.84,108.16,1
+2025-10-31,Organic Cotton Hoodie,Apparel,North,8,680,267.77,412.23,8
+2025-11-01,Ergonomic Office Chair,Home Goods,South,6,2100,1126.56,973.44,6
+2025-11-01,Standing Desk Converter,Home Goods,East,13,3770,1969.73,1800.27,14
+2025-11-01,Smart Earbuds Pro,Electronics,Central,11,1650,764.67,885.33,8
+2025-11-01,Pro Laptop 15,Electronics,West,7,8400,5987.12,2412.88,6
+2025-11-01,Pro Laptop 15,Electronics,East,15,18000,12756.98,5243.02,16
+2025-11-01,Smart Earbuds Pro,Electronics,East,8,1200,565.01,634.99,6
+2025-11-02,Pro Laptop 15,Electronics,Central,13,15600,11069.05,4530.95,14
+2025-11-02,Stainless Steel Water Bottle,Home Goods,South,4,140,65.9,74.1,3
+2025-11-02,Noise Canceling Headphones,Electronics,North,5,1400,711.72,688.28,4
+2025-11-02,Pro Laptop 15,Electronics,Central,9,10800,7678.13,3121.87,7
+2025-11-03,Standing Desk Converter,Home Goods,East,5,1450,761.37,688.63,5
+2025-11-03,Mechanical Gaming Keyboard,Electronics,Central,4,480,232.71,247.29,3
+2025-11-03,Stainless Steel Water Bottle,Home Goods,Central,8,280,103.28,176.72,5
+2025-11-03,Pro Laptop 15,Electronics,North,7,8400,5957.42,2442.58,6
+2025-11-04,Classic Denim Jacket,Apparel,Central,11,1045,482.63,562.37,11
+2025-11-04,Classic Denim Jacket,Apparel,East,5,475,219.95,255.05,3
+2025-11-04,Standing Desk Converter,Home Goods,North,15,4350,2289.01,2060.99,13
+2025-11-05,Smart Earbuds Pro,Electronics,West,2,300,155.5,144.5,2
+2025-11-05,Noise Canceling Headphones,Electronics,West,4,1120,607.64,512.36,3
+2025-11-05,Classic Denim Jacket,Apparel,East,15,1425,621.36,803.64,11
+2025-11-06,Stainless Steel Water Bottle,Home Goods,West,8,280,102.36,177.64,7
+2025-11-06,Stainless Steel Water Bottle,Home Goods,West,8,280,139.06,140.94,6
+2025-11-06,Stainless Steel Water Bottle,Home Goods,Central,10,350,130.73,219.27,7
+2025-11-06,Smart Earbuds Pro,Electronics,East,9,1350,619.23,730.77,9
+2025-11-07,Noise Canceling Headphones,Electronics,West,10,2800,1423.6,1376.4,10
+2025-11-07,Standing Desk Converter,Home Goods,South,8,2320,1222.27,1097.73,6
+2025-11-07,Classic Denim Jacket,Apparel,West,13,1235,569.11,665.89,12
+2025-11-07,Stainless Steel Water Bottle,Home Goods,Central,12,420,159.63,260.37,12
+2025-11-07,Smart Earbuds Pro,Electronics,Central,14,2100,936.9,1163.1,13
+2025-11-07,Noise Canceling Headphones,Electronics,East,9,2520,1269.39,1250.61,8
+2025-11-08,Running Shoes Ultra,Apparel,North,10,1400,609.89,790.11,11
+2025-11-08,Running Shoes Ultra,Apparel,East,8,1120,514.02,605.98,5
+2025-11-08,Organic Cotton Hoodie,Apparel,South,15,1275,481.13,793.87,16
+2025-11-08,Pro Laptop 15,Electronics,South,11,13200,9361.71,3838.29,10
+2025-11-09,Classic Denim Jacket,Apparel,Central,8,760,333.8,426.2,8
+2025-11-09,Stainless Steel Water Bottle,Home Goods,East,10,350,160.75,189.25,10
+2025-11-09,Running Shoes Ultra,Apparel,East,2,280,151.22,128.78,2
+2025-11-09,Standing Desk Converter,Home Goods,West,14,4060,2110.74,1949.26,11
+2025-11-09,Stainless Steel Water Bottle,Home Goods,Central,1,35,17.04,17.96,1
+2025-11-10,Smart Earbuds Pro,Electronics,East,14,2100,916.4,1183.6,12
+2025-11-10,Classic Denim Jacket,Apparel,West,11,1045,459.32,585.68,9
+2025-11-10,Running Shoes Ultra,Apparel,West,9,1260,554.5,705.5,7
+2025-11-10,Ergonomic Office Chair,Home Goods,South,9,3150,1642.31,1507.69,10
+2025-11-11,Ergonomic Office Chair,Home Goods,East,14,4900,2555.15,2344.85,10
+2025-11-11,Smart Earbuds Pro,Electronics,North,3,450,232.46,217.54,2
+2025-11-11,Running Shoes Ultra,Apparel,South,2,280,131.17,148.83,2
+2025-11-11,Noise Canceling Headphones,Electronics,Central,15,4200,2124.16,2075.84,11
+2025-11-11,Standing Desk Converter,Home Goods,West,9,2610,1391.9,1218.1,8
+2025-11-12,Ergonomic Office Chair,Home Goods,West,10,3500,1805.33,1694.67,9
+2025-11-12,Organic Cotton Hoodie,Apparel,Central,5,425,173.49,251.51,4
+2025-11-12,Stainless Steel Water Bottle,Home Goods,North,1,35,42.57,-7.57,1
+2025-11-13,Classic Denim Jacket,Apparel,West,12,1140,488.6,651.4,12
+2025-11-13,Standing Desk Converter,Home Goods,East,8,2320,1228.26,1091.74,7
+2025-11-14,Smart Earbuds Pro,Electronics,South,8,1200,553.38,646.62,8
+2025-11-14,Smart Earbuds Pro,Electronics,Central,13,1950,876.08,1073.92,13
+2025-11-14,Stainless Steel Water Bottle,Home Goods,Central,13,455,161.49,293.51,12
+2025-11-14,Noise Canceling Headphones,Electronics,Central,12,3360,1699.92,1660.08,10
+2025-11-14,Mechanical Gaming Keyboard,Electronics,East,3,360,171.59,188.41,3
+2025-11-14,Mechanical Gaming Keyboard,Electronics,Central,5,600,282.76,317.24,4
+2025-11-15,Classic Denim Jacket,Apparel,North,11,1045,489.57,555.43,12
+2025-11-15,Classic Denim Jacket,Apparel,North,5,475,226.81,248.19,3
+2025-11-15,Smart Earbuds Pro,Electronics,East,5,750,335.96,414.04,4
+2025-11-16,Pro Laptop 15,Electronics,North,10,12000,8512.86,3487.14,9
+2025-11-16,Ergonomic Office Chair,Home Goods,West,6,2100,1121.35,978.65,4
+2025-11-16,Organic Cotton Hoodie,Apparel,West,3,255,130.97,124.03,3
+2025-11-16,Stainless Steel Water Bottle,Home Goods,North,3,105,67.8,37.2,3
+2025-11-17,Running Shoes Ultra,Apparel,West,4,560,274.73,285.27,4
+2025-11-17,Ergonomic Office Chair,Home Goods,South,10,3500,1838.05,1661.95,8
+2025-11-17,Mechanical Gaming Keyboard,Electronics,North,1,120,67.54,52.46,1
+2025-11-17,Mechanical Gaming Keyboard,Electronics,West,12,1440,707.67,732.33,13
+2025-11-17,Organic Cotton Hoodie,Apparel,West,11,935,366.75,568.25,10
+2025-11-18,Standing Desk Converter,Home Goods,West,1,290,168.0,122.0,1
+2025-11-18,Running Shoes Ultra,Apparel,East,9,1260,575.73,684.27,6
+2025-11-18,Standing Desk Converter,Home Goods,East,14,4060,2124.43,1935.57,16
+2025-11-19,Stainless Steel Water Bottle,Home Goods,East,5,175,101.1,73.9,4
+2025-11-19,Classic Denim Jacket,Apparel,West,8,760,359.79,400.21,8
+2025-11-19,Classic Denim Jacket,Apparel,South,9,855,380.18,474.82,9
+2025-11-19,Ergonomic Office Chair,Home Goods,East,9,3150,1625.48,1524.52,6
+2025-11-20,Pro Laptop 15,Electronics,West,2,2400,1728.64,671.36,2
+2025-11-20,Stainless Steel Water Bottle,Home Goods,South,12,420,161.75,258.25,9
+2025-11-21,Classic Denim Jacket,Apparel,North,1,95,87.23,7.77,1
+2025-11-21,Organic Cotton Hoodie,Apparel,Central,11,935,340.48,594.52,12
+2025-11-22,Classic Denim Jacket,Apparel,South,28,2660,1165.32,1494.68,29
+2025-11-22,Mechanical Gaming Keyboard,Electronics,East,24,2880,1353.75,1526.25,27
+2025-11-23,Running Shoes Ultra,Apparel,East,20,2800,1240.13,1559.87,16
+2025-11-23,Pro Laptop 15,Electronics,West,35,42000,29799.82,12200.18,29
+2025-11-23,Mechanical Gaming Keyboard,Electronics,South,24,2880,1347.13,1532.87,27
+2025-11-23,Classic Denim Jacket,Apparel,West,18,1710,729.88,980.12,17
+2025-11-24,Organic Cotton Hoodie,Apparel,Central,33,2805,1036.07,1768.93,34
+2025-11-24,Smart Earbuds Pro,Electronics,North,6,900,420.71,479.29,4
+2025-11-24,Noise Canceling Headphones,Electronics,North,90,25200,12611.7,12588.3,91
+2025-11-24,Pro Laptop 15,Electronics,West,20,24000,17036.5,6963.5,23
+2025-11-24,Classic Denim Jacket,Apparel,North,54,5130,2186.52,2943.48,48
+2025-11-25,Standing Desk Converter,Home Goods,South,6,1740,947.94,792.06,6
+2025-11-25,Noise Canceling Headphones,Electronics,North,50,14000,7020.0,6980.0,42
+2025-11-26,Smart Earbuds Pro,Electronics,East,45,6750,2933.62,3816.38,41
+2025-11-26,Mechanical Gaming Keyboard,Electronics,South,9,1080,543.54,536.46,9
+2025-11-27,Running Shoes Ultra,Apparel,North,55,7700,3326.89,4373.11,62
+2025-11-27,Noise Canceling Headphones,Electronics,South,9,2520,1273.69,1246.31,9
+2025-11-27,Classic Denim Jacket,Apparel,South,48,4560,1927.83,2632.17,46
+2025-11-27,Mechanical Gaming Keyboard,Electronics,West,54,6480,3018.5,3461.5,38
+2025-11-28,Pro Laptop 15,Electronics,East,13,15600,11087.45,4512.55,11
+2025-11-28,Organic Cotton Hoodie,Apparel,Central,8,680,287.3,392.7,9
+2025-11-28,Standing Desk Converter,Home Goods,South,12,3480,1831.07,1648.93,13
+2025-11-28,Pro Laptop 15,Electronics,South,8,9600,6834.42,2765.58,7
+2025-11-29,Pro Laptop 15,Electronics,South,12,14400,10234.2,4165.8,8
+2025-11-29,Pro Laptop 15,Electronics,East,14,16800,11940.72,4859.28,12
+2025-11-29,Ergonomic Office Chair,Home Goods,Central,2,700,401.8,298.2,1
+2025-11-29,Noise Canceling Headphones,Electronics,Central,13,3640,1852.7,1787.3,9
+2025-11-29,Organic Cotton Hoodie,Apparel,West,6,510,221.52,288.48,7
+2025-11-29,Running Shoes Ultra,Apparel,East,2,280,168.91,111.09,1
+2025-11-30,Stainless Steel Water Bottle,Home Goods,South,13,455,163.05,291.95,10
+2025-11-30,Smart Earbuds Pro,Electronics,North,5,750,336.36,413.64,4
+2025-11-30,Stainless Steel Water Bottle,Home Goods,Central,3,105,60.74,44.26,3
+2025-12-01,Ergonomic Office Chair,Home Goods,North,13,4550,2383.13,2166.87,13
+2025-12-01,Ergonomic Office Chair,Home Goods,North,15,5250,2726.91,2523.09,10
+2025-12-02,Smart Earbuds Pro,Electronics,Central,15,2250,992.77,1257.23,15
+2025-12-02,Noise Canceling Headphones,Electronics,South,4,1120,571.44,548.56,3
+2025-12-02,Noise Canceling Headphones,Electronics,West,4,1120,607.21,512.79,4
+2025-12-03,Classic Denim Jacket,Apparel,South,12,1140,507.49,632.51,14
+2025-12-03,Mechanical Gaming Keyboard,Electronics,East,7,840,390.21,449.79,5
+2025-12-04,Standing Desk Converter,Home Goods,North,10,2900,1521.29,1378.71,10
+2025-12-04,Standing Desk Converter,Home Goods,Central,4,1160,625.89,534.11,4
+2025-12-05,Mechanical Gaming Keyboard,Electronics,North,4,480,230.07,249.93,3
+2025-12-05,Noise Canceling Headphones,Electronics,West,3,840,432.19,407.81,3
+2025-12-05,Pro Laptop 15,Electronics,East,5,6000,4264.43,1735.57,4
+2025-12-06,Noise Canceling Headphones,Electronics,North,2,560,318.32,241.68,2
+2025-12-06,Ergonomic Office Chair,Home Goods,South,13,4550,2346.31,2203.69,12
+2025-12-06,Smart Earbuds Pro,Electronics,South,12,1800,805.02,994.98,11
+2025-12-06,Running Shoes Ultra,Apparel,South,12,1680,755.46,924.54,10
+2025-12-06,Smart Earbuds Pro,Electronics,East,4,600,269.41,330.59,4
+2025-12-06,Organic Cotton Hoodie,Apparel,West,15,1275,464.93,810.07,14
+2025-12-07,Pro Laptop 15,Electronics,West,3,3600,2564.73,1035.27,3
+2025-12-07,Ergonomic Office Chair,Home Goods,West,6,2100,1091.14,1008.86,6
+2025-12-07,Stainless Steel Water Bottle,Home Goods,East,4,140,68.12,71.88,2
+2025-12-07,Classic Denim Jacket,Apparel,North,5,475,211.14,263.86,5
+2025-12-07,Noise Canceling Headphones,Electronics,West,3,840,459.22,380.78,2
+2025-12-08,Classic Denim Jacket,Apparel,South,13,1235,560.76,674.24,15
+2025-12-08,Ergonomic Office Chair,Home Goods,Central,9,3150,1663.48,1486.52,6
+2025-12-08,Standing Desk Converter,Home Goods,West,14,4060,2149.8,1910.2,13
+2025-12-08,Noise Canceling Headphones,Electronics,East,1,280,177.85,102.15,1
+2025-12-09,Organic Cotton Hoodie,Apparel,East,7,595,241.08,353.92,8
+2025-12-09,Classic Denim Jacket,Apparel,South,15,1425,630.82,794.18,10
+2025-12-09,Pro Laptop 15,Electronics,North,8,9600,6838.01,2761.99,7
+2025-12-10,Standing Desk Converter,Home Goods,West,8,2320,1241.44,1078.56,8
+2025-12-10,Smart Earbuds Pro,Electronics,West,8,1200,535.82,664.18,7
+2025-12-10,Pro Laptop 15,Electronics,West,4,4800,3410.97,1389.03,3
+2025-12-10,Smart Earbuds Pro,Electronics,North,8,1200,555.11,644.89,6
+2025-12-10,Noise Canceling Headphones,Electronics,Central,12,3360,1711.26,1648.74,14
+2025-12-11,Ergonomic Office Chair,Home Goods,West,3,1050,580.54,469.46,2
+2025-12-11,Noise Canceling Headphones,Electronics,North,14,3920,1993.23,1926.77,12
+2025-12-11,Stainless Steel Water Bottle,Home Goods,Central,1,35,30.35,4.65,1
+2025-12-11,Classic Denim Jacket,Apparel,Central,10,950,440.75,509.25,10
+2025-12-11,Smart Earbuds Pro,Electronics,Central,15,2250,995.11,1254.89,17
+2025-12-12,Stainless Steel Water Bottle,Home Goods,North,2,70,46.23,23.77,1
+2025-12-12,Pro Laptop 15,Electronics,East,6,7200,5112.89,2087.11,5
+2025-12-12,Smart Earbuds Pro,Electronics,Central,12,1800,819.81,980.19,9
+2025-12-12,Stainless Steel Water Bottle,Home Goods,South,9,315,118.11,196.89,8
+2025-12-12,Classic Denim Jacket,Apparel,South,13,1235,558.53,676.47,10
+2025-12-12,Stainless Steel Water Bottle,Home Goods,East,9,315,143.61,171.39,7
+2025-12-13,Stainless Steel Water Bottle,Home Goods,East,8,280,122.88,157.12,7
+2025-12-13,Smart Earbuds Pro,Electronics,West,12,1800,808.94,991.06,13
+2025-12-14,Noise Canceling Headphones,Electronics,Central,6,1680,881.0,799.0,7
+2025-12-14,Smart Earbuds Pro,Electronics,South,15,2250,1019.78,1230.22,11
+2025-12-14,Running Shoes Ultra,Apparel,South,5,700,348.12,351.88,3
+2025-12-14,Ergonomic Office Chair,Home Goods,East,2,700,396.37,303.63,1
+2025-12-15,Standing Desk Converter,Home Goods,North,5,1450,773.74,676.26,5
+2025-12-15,Ergonomic Office Chair,Home Goods,West,6,2100,1103.91,996.09,6
+2025-12-15,Pro Laptop 15,Electronics,East,4,4800,3407.83,1392.17,4
+2025-12-16,Standing Desk Converter,Home Goods,East,7,2030,1081.04,948.96,7
+2025-12-16,Stainless Steel Water Bottle,Home Goods,West,10,350,154.96,195.04,9
+2025-12-16,Standing Desk Converter,Home Goods,West,8,2320,1218.68,1101.32,6
+2025-12-17,Ergonomic Office Chair,Home Goods,East,4,1400,746.79,653.21,4
+2025-12-17,Pro Laptop 15,Electronics,South,6,7200,5117.8,2082.2,7
+2025-12-17,Classic Denim Jacket,Apparel,South,12,1140,509.09,630.91,9
+2025-12-17,Ergonomic Office Chair,Home Goods,South,3,1050,555.71,494.29,2
+2025-12-18,Classic Denim Jacket,Apparel,South,8,760,336.72,423.28,6
+2025-12-18,Standing Desk Converter,Home Goods,North,11,3190,1669.26,1520.74,9
+2025-12-18,Stainless Steel Water Bottle,Home Goods,West,9,315,156.9,158.1,8
+2025-12-18,Smart Earbuds Pro,Electronics,North,7,1050,501.9,548.1,7
+2025-12-19,Stainless Steel Water Bottle,Home Goods,South,1,35,60.66,-25.66,1
+2025-12-19,Standing Desk Converter,Home Goods,East,11,3190,1686.75,1503.25,10
+2025-12-19,Mechanical Gaming Keyboard,Electronics,Central,11,1320,616.62,703.38,10
+2025-12-19,Noise Canceling Headphones,Electronics,East,12,3360,1690.05,1669.95,11
+2025-12-19,Pro Laptop 15,Electronics,South,11,13200,9379.79,3820.21,9
+2025-12-20,Classic Denim Jacket,Apparel,South,8,760,341.08,418.92,6
+2025-12-20,Classic Denim Jacket,Apparel,South,10,950,428.69,521.31,10
+2025-12-20,Mechanical Gaming Keyboard,Electronics,South,1,120,63.76,56.24,1
+2025-12-20,Smart Earbuds Pro,Electronics,Central,7,1050,468.75,581.25,6
+2025-12-20,Classic Denim Jacket,Apparel,Central,1,95,85.88,9.12,1
+2025-12-21,Running Shoes Ultra,Apparel,East,7,980,441.78,538.22,5
+2025-12-21,Stainless Steel Water Bottle,Home Goods,East,8,280,140.34,139.66,5
+2025-12-21,Noise Canceling Headphones,Electronics,West,13,3640,1844.91,1795.09,10
+2025-12-22,Running Shoes Ultra,Apparel,South,14,1960,871.42,1088.58,10
+2025-12-22,Organic Cotton Hoodie,Apparel,East,8,680,289.48,390.52,7
+2025-12-22,Stainless Steel Water Bottle,Home Goods,North,15,525,228.2,296.8,16
+2025-12-22,Smart Earbuds Pro,Electronics,North,7,1050,488.75,561.25,5
+2025-12-22,Ergonomic Office Chair,Home Goods,Central,8,2800,1476.96,1323.04,8
+2025-12-23,Organic Cotton Hoodie,Apparel,South,14,1190,442.18,747.82,13
+2025-12-23,Pro Laptop 15,Electronics,East,14,16800,11931.33,4868.67,13
+2025-12-23,Noise Canceling Headphones,Electronics,South,1,280,180.6,99.4,1
+2025-12-24,Noise Canceling Headphones,Electronics,North,11,3080,1574.97,1505.03,9
+2025-12-24,Ergonomic Office Chair,Home Goods,West,15,5250,2735.95,2514.05,12
+2025-12-24,Smart Earbuds Pro,Electronics,East,8,1200,569.74,630.26,5
+2025-12-24,Stainless Steel Water Bottle,Home Goods,Central,8,280,126.45,153.55,9
+2025-12-25,Smart Earbuds Pro,Electronics,East,9,1350,622.98,727.02,6
+2025-12-25,Mechanical Gaming Keyboard,Electronics,South,10,1200,557.63,642.37,8
+2025-12-25,Ergonomic Office Chair,Home Goods,East,3,1050,547.38,502.62,2
+2025-12-25,Stainless Steel Water Bottle,Home Goods,North,5,175,78.12,96.88,5
+2025-12-25,Smart Earbuds Pro,Electronics,Central,4,600,299.49,300.51,3
+2025-12-26,Classic Denim Jacket,Apparel,South,9,855,379.52,475.48,7
+2025-12-26,Mechanical Gaming Keyboard,Electronics,East,11,1320,641.41,678.59,9
+2025-12-27,Classic Denim Jacket,Apparel,East,14,1330,571.47,758.53,10
+2025-12-27,Mechanical Gaming Keyboard,Electronics,East,13,1560,741.82,818.18,11
+2025-12-27,Ergonomic Office Chair,Home Goods,North,4,1400,731.95,668.05,3
+2025-12-27,Organic Cotton Hoodie,Apparel,Central,10,850,336.03,513.97,11
+2025-12-27,Standing Desk Converter,Home Goods,Central,12,3480,1839.03,1640.97,9
+2025-12-27,Noise Canceling Headphones,Electronics,North,2,560,321.85,238.15,2
+2025-12-28,Stainless Steel Water Bottle,Home Goods,East,12,420,165.32,254.68,13
+2025-12-28,Classic Denim Jacket,Apparel,Central,13,1235,568.66,666.34,10
+2025-12-28,Mechanical Gaming Keyboard,Electronics,North,12,1440,701.66,738.34,9
+2025-12-28,Ergonomic Office Chair,Home Goods,South,5,1750,910.64,839.36,3
+2025-12-28,Smart Earbuds Pro,Electronics,West,12,1800,819.34,980.66,9
+2025-12-29,Noise Canceling Headphones,Electronics,West,1,280,153.84,126.16,1
+2025-12-29,Standing Desk Converter,Home Goods,Central,1,290,176.11,113.89,1
+2025-12-30,Smart Earbuds Pro,Electronics,East,11,1650,720.46,929.54,8
+2025-12-30,Smart Earbuds Pro,Electronics,Central,4,600,291.44,308.56,3
+2025-12-31,Pro Laptop 15,Electronics,North,3,3600,2593.06,1006.94,3
+2025-12-31,Classic Denim Jacket,Apparel,East,6,570,252.23,317.77,5
+2025-12-31,Classic Denim Jacket,Apparel,South,9,855,390.66,464.34,6
+2025-12-31,Classic Denim Jacket,Apparel,North,9,855,374.76,480.24,7

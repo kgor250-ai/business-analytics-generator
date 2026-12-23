@@ -1,0 +1,109 @@
+date,product,category,region,sales,revenue,expenses,profit,customer_count
+2025-01-01,Enterprise Cloud,Enterprise,North America,43,103200,31451,71749,43
+2025-01-01,Enterprise Cloud,Enterprise,EMEA,59,141600,42308,99292,59
+2025-01-01,Enterprise Cloud,Enterprise,APAC,31,74400,24592,49808,31
+2025-01-01,Business Scale,Pro,North America,38,30400,12765,17635,38
+2025-01-01,Business Scale,Pro,EMEA,57,45600,17563,28037,57
+2025-01-01,Business Scale,Pro,APAC,55,44000,16050,27950,55
+2025-01-01,Starter Team,Starter,North America,36,9000,4780,4220,36
+2025-01-01,Starter Team,Starter,EMEA,31,7750,3850,3900,31
+2025-01-01,Starter Team,Starter,APAC,47,11750,5537,6213,47
+2025-02-01,Enterprise Cloud,Enterprise,North America,56,134400,40638,93762,56
+2025-02-01,Enterprise Cloud,Enterprise,EMEA,61,146400,44166,102234,61
+2025-02-01,Enterprise Cloud,Enterprise,APAC,55,132000,39731,92269,55
+2025-02-01,Business Scale,Pro,North America,49,39200,13993,25207,49
+2025-02-01,Business Scale,Pro,EMEA,58,46400,16305,30095,58
+2025-02-01,Business Scale,Pro,APAC,62,49600,17398,32202,62
+2025-02-01,Starter Team,Starter,North America,60,15000,7361,7639,60
+2025-02-01,Starter Team,Starter,EMEA,52,13000,6603,6397,52
+2025-02-01,Starter Team,Starter,APAC,47,11750,5901,5849,47
+2025-03-01,Enterprise Cloud,Enterprise,North America,35,84000,25668,58332,35
+2025-03-01,Enterprise Cloud,Enterprise,EMEA,53,127200,39111,88089,53
+2025-03-01,Enterprise Cloud,Enterprise,APAC,40,96000,29788,66212,40
+2025-03-01,Business Scale,Pro,North America,51,40800,15195,25605,51
+2025-03-01,Business Scale,Pro,EMEA,52,41600,15927,25673,52
+2025-03-01,Business Scale,Pro,APAC,61,48800,17322,31478,61
+2025-03-01,Starter Team,Starter,North America,68,17000,7274,9726,68
+2025-03-01,Starter Team,Starter,EMEA,51,12750,6831,5919,51
+2025-03-01,Starter Team,Starter,APAC,60,15000,6186,8814,60
+2025-04-01,Enterprise Cloud,Enterprise,North America,41,98400,31532,66868,41
+2025-04-01,Enterprise Cloud,Enterprise,EMEA,67,160800,49823,110977,67
+2025-04-01,Enterprise Cloud,Enterprise,APAC,60,144000,43367,100633,60
+2025-04-01,Business Scale,Pro,North America,37,29600,12000,17600,37
+2025-04-01,Business Scale,Pro,EMEA,68,54400,20056,34344,68
+2025-04-01,Business Scale,Pro,APAC,43,34400,12991,21409,43
+2025-04-01,Starter Team,Starter,North America,65,16250,7270,8980,65
+2025-04-01,Starter Team,Starter,EMEA,42,10500,4604,5896,42
+2025-04-01,Starter Team,Starter,APAC,46,11500,5488,6012,46
+2025-05-01,Enterprise Cloud,Enterprise,North America,66,158400,48623,109777,66
+2025-05-01,Enterprise Cloud,Enterprise,EMEA,47,112800,35418,77382,47
+2025-05-01,Enterprise Cloud,Enterprise,APAC,51,122400,36832,85568,51
+2025-05-01,Business Scale,Pro,North America,64,51200,19637,31563,64
+2025-05-01,Business Scale,Pro,EMEA,53,42400,15473,26927,53
+2025-05-01,Business Scale,Pro,APAC,53,42400,15998,26402,53
+2025-05-01,Starter Team,Starter,North America,66,16500,6531,9969,66
+2025-05-01,Starter Team,Starter,EMEA,55,13750,7116,6634,55
+2025-05-01,Starter Team,Starter,APAC,68,17000,7925,9075,68
+2025-06-01,Enterprise Cloud,Enterprise,North America,76,182400,54770,127630,76
+2025-06-01,Enterprise Cloud,Enterprise,EMEA,62,148800,45948,102852,62
+2025-06-01,Enterprise Cloud,Enterprise,APAC,70,168000,50729,117271,70
+2025-06-01,Business Scale,Pro,North America,75,60000,21865,38135,75
+2025-06-01,Business Scale,Pro,EMEA,70,56000,20192,35808,70
+2025-06-01,Business Scale,Pro,APAC,77,61600,21591,40009,77
+2025-06-01,Starter Team,Starter,North America,54,13500,6892,6608,54
+2025-06-01,Starter Team,Starter,EMEA,74,18500,7141,11359,74
+2025-06-01,Starter Team,Starter,APAC,52,13000,5673,7327,52
+2025-07-01,Enterprise Cloud,Enterprise,North America,80,192000,58018,133982,80
+2025-07-01,Enterprise Cloud,Enterprise,EMEA,63,151200,46386,104814,63
+2025-07-01,Enterprise Cloud,Enterprise,APAC,57,136800,40960,95840,57
+2025-07-01,Business Scale,Pro,North America,55,44000,16811,27189,55
+2025-07-01,Business Scale,Pro,EMEA,52,41600,16220,25380,52
+2025-07-01,Business Scale,Pro,APAC,53,42400,15800,26600,53
+2025-07-01,Starter Team,Starter,North America,50,12500,6990,5510,50
+2025-07-01,Starter Team,Starter,EMEA,60,15000,6583,8417,60
+2025-07-01,Starter Team,Starter,APAC,69,17250,6832,10418,69
+2025-08-01,Enterprise Cloud,Enterprise,North America,97,232800,70173,162627,97
+2025-08-01,Enterprise Cloud,Enterprise,EMEA,84,201600,61356,140244,84
+2025-08-01,Enterprise Cloud,Enterprise,APAC,82,196800,59753,137047,82
+2025-08-01,Business Scale,Pro,North America,111,88800,31431,57369,111
+2025-08-01,Business Scale,Pro,EMEA,109,87200,30963,56237,109
+2025-08-01,Business Scale,Pro,APAC,107,85600,29233,56367,107
+2025-08-01,Starter Team,Starter,North America,96,24000,10035,13965,96
+2025-08-01,Starter Team,Starter,EMEA,109,27250,10724,16526,109
+2025-08-01,Starter Team,Starter,APAC,110,27500,10335,17165,110
+2025-09-01,Enterprise Cloud,Enterprise,North America,91,218400,65403,152997,91
+2025-09-01,Enterprise Cloud,Enterprise,EMEA,91,218400,65819,152581,91
+2025-09-01,Enterprise Cloud,Enterprise,APAC,58,139200,43550,95650,58
+2025-09-01,Business Scale,Pro,North America,59,47200,17221,29979,59
+2025-09-01,Business Scale,Pro,EMEA,64,51200,18425,32775,64
+2025-09-01,Business Scale,Pro,APAC,85,68000,23744,44256,85
+2025-09-01,Starter Team,Starter,North America,81,20250,8386,11864,81
+2025-09-01,Starter Team,Starter,EMEA,86,21500,7953,13547,86
+2025-09-01,Starter Team,Starter,APAC,59,14750,6082,8668,59
+2025-10-01,Enterprise Cloud,Enterprise,North America,96,230400,69550,160850,96
+2025-10-01,Enterprise Cloud,Enterprise,EMEA,80,192000,58811,133189,80
+2025-10-01,Enterprise Cloud,Enterprise,APAC,71,170400,51706,118694,71
+2025-10-01,Business Scale,Pro,North America,88,70400,24155,46245,88
+2025-10-01,Business Scale,Pro,EMEA,80,64000,23265,40735,80
+2025-10-01,Business Scale,Pro,APAC,85,68000,24098,43902,85
+2025-10-01,Starter Team,Starter,North America,68,17000,7605,9395,68
+2025-10-01,Starter Team,Starter,EMEA,92,23000,9711,13289,92
+2025-10-01,Starter Team,Starter,APAC,96,24000,10083,13917,96
+2025-11-01,Enterprise Cloud,Enterprise,North America,99,237600,71471,166129,99
+2025-11-01,Enterprise Cloud,Enterprise,EMEA,95,228000,68474,159526,95
+2025-11-01,Enterprise Cloud,Enterprise,APAC,100,240000,72749,167251,100
+2025-11-01,Business Scale,Pro,North America,75,60000,21537,38463,75
+2025-11-01,Business Scale,Pro,EMEA,68,54400,19481,34919,68
+2025-11-01,Business Scale,Pro,APAC,81,64800,23073,41727,81
+2025-11-01,Starter Team,Starter,North America,89,22250,9383,12867,89
+2025-11-01,Starter Team,Starter,EMEA,87,21750,9529,12221,87
+2025-11-01,Starter Team,Starter,APAC,83,20750,8296,12454,83
+2025-12-01,Enterprise Cloud,Enterprise,North America,72,172800,51457,121343,72
+2025-12-01,Enterprise Cloud,Enterprise,EMEA,71,170400,50962,119438,71
+2025-12-01,Enterprise Cloud,Enterprise,APAC,92,220800,66114,154686,92
+2025-12-01,Business Scale,Pro,North America,70,56000,20767,35233,70
+2025-12-01,Business Scale,Pro,EMEA,90,72000,25179,46821,90
+2025-12-01,Business Scale,Pro,APAC,75,60000,21376,38624,75
+2025-12-01,Starter Team,Starter,North America,91,22750,9011,13739,91
+2025-12-01,Starter Team,Starter,EMEA,95,23750,9319,14431,95
+2025-12-01,Starter Team,Starter,APAC,72,18000,8114,9886,72
