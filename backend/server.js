@@ -206,9 +206,12 @@ async function initializeSystem() {
   }
 }
 
-const server = app.listen(config.PORT, async () => {
-  console.log(`Backend Server running on port ${config.PORT}`);
-  await initializeSystem();
-});
+let server = null;
+if (require.main === module) {
+  server = app.listen(config.PORT, async () => {
+    console.log(`Backend Server running on port ${config.PORT}`);
+    await initializeSystem();
+  });
+}
 
-module.exports = { app, server };
+module.exports = { app, server, initializeSystem };

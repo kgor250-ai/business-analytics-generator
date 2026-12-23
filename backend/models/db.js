@@ -23,6 +23,10 @@ async function getDb() {
   if (fs.existsSync(config.DB_PATH)) {
     const fileBuffer = fs.readFileSync(config.DB_PATH);
     dbInstance = new SQLModule.Database(fileBuffer);
+  } else if (config.SEED_DB_PATH && fs.existsSync(config.SEED_DB_PATH)) {
+    fs.copyFileSync(config.SEED_DB_PATH, config.DB_PATH);
+    const fileBuffer = fs.readFileSync(config.DB_PATH);
+    dbInstance = new SQLModule.Database(fileBuffer);
   } else {
     dbInstance = new SQLModule.Database();
     if (fs.existsSync(config.SCHEMA_PATH)) {
